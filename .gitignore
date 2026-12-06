@@ -13,6 +13,8 @@
 *.gif
 *.blend
 *.blend1
+*.task
+*.pt
 
 # 逐帧序列与临时试转目录
 **/*_frames/
