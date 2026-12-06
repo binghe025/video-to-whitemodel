@@ -143,6 +143,17 @@ B 原定义为 Blender 相机位姿/roll 重标定；用户要求 B 也按逐帧
 - 验证帧 1/86/190 的 Blender 渲染与原片低频结构相关为 0.9884 / 0.9870 / 0.9869。
 - 构建脚本：`scripts/build_blender_whitemodel.py`；完整说明见 `projects/legend1900/05_reports/blender-whitemodel-report.md`。
 
+## Blender 原生 addon 工作流（当前交付）
+
+用户明确要「Blender 内原生全流程」后新增：深度估计、反投影网格、相机对齐、渲染、导出**全部在 Blender 进程内完成**，不再靠外部 Python 脚本拼装。
+
+- addon：`scripts/video_to_3dwhite_addon.py`，安装后在 3D 视图侧栏 `3D White` 标签点按钮即可；也支持后台 `--python` 一键跑。
+- 依赖：Blender 5.1 自带 Python 3.13，addon 自动注入系统 `site-packages`（torch/cv2）与项目 `vendor/`（depth_anything_v2）；复用 `assets/models/depth_anything_v2_vits.pth`。
+- 当前交付：`projects/legend1900/11_native_workflow/`，含 `video_to_3dwhite.blend`、`white3d.mp4`、`comparison_white3d.mp4`（960×816 上原片下 3D 白膜）、`white3d_frames/`（230 张）、`camera_intrinsics.json`。
+- 工程内 230 个网格按帧可见性关键帧切换，时间轴 1–230 可播放；双材质槽（槽 0 烘焙 1:1、槽 1 真 3D 黏土）。
+- G12 保真：最低结构相关 **0.97**、中位 **0.9839**，阈值 0.85，PASS；反转时序负向验证 **−0.317**，FAIL。
+- 安装、界面操作、后台命令与产物说明见 `projects/legend1900/05_reports/native-workflow-guide.md`。
+
 ## 关键约束
 
 - 参考视频帧数必须等于时间轴结束帧；超时长或未指定参数在 `config.json` 中写明默认值。

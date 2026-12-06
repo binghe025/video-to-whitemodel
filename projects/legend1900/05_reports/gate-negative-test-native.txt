@@ -1,0 +1,1 @@
+G12 NAT/white: pass=False frames=230/230 min_structure_corr=-0.317 median=0.0713 th={'structure_corr': 0.85}

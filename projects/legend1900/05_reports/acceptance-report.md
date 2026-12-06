@@ -150,3 +150,13 @@
 - 构建时从空白场景重建，修复了继承启动场景合成器设置导致的黑屏。
 - 完整报告：`05_reports/blender-whitemodel-report.md`；构建脚本 `scripts/build_blender_whitemodel.py`。
 - **当前有效交付为 A + B + 深度3D + Blender 工程封装**；v1–v5 几何重建仍全部作废。该工程是逐帧网格切换，不是单一连续变形场景。
+
+## Blender 原生 addon 工作流版（2026-12-06）
+
+- 用户明确要「Blender 内原生全流程」而非外部脚本拼装。新增 `scripts/video_to_3dwhite_addon.py`：深度估计、反投影网格、相机对齐、渲染、导出全部在 Blender 进程内完成。
+- 依赖注入：Blender 5.1 自带 Python 3.13，addon 自动把系统 `site-packages`（torch/cv2）与项目 `vendor/`（depth_anything_v2）加入 `sys.path`；深度模型在 Blender 内 `torch.no_grad()` 推理。
+- 交付：`11_native_workflow/video_to_3dwhite.blend`（约 210MB）、`white3d.mp4`、`comparison_white3d.mp4`（960×816 上原片下 3D 白膜）、`white3d_frames/`（230 张）、`camera_intrinsics.json`。
+- 工程内 230 个网格按帧可见性关键帧切换，时间轴 1–230 可播放；双材质槽（槽 0 烘焙 1:1、槽 1 真 3D 黏土）。全片处理用时 918 秒。
+- G12 保真：最低结构相关 **0.97**、中位 **0.9839**，阈值 0.85，PASS；反转时序负向验证 **−0.317**、FAIL、退出码 1。
+- 九点审计图：`11_native_workflow/final_native_p1..p3.png`；安装与操作说明：`05_reports/native-workflow-guide.md`。
+- **当前有效交付为 A + B + 深度3D + Blender 工程封装 + NAT 原生 addon 工作流**；v1–v5 几何重建仍全部作废。

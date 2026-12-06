@@ -2,9 +2,9 @@
   "project": "legend1900",
   "passed": true,
   "acceptance_scope": {
-    "active_route": "A-原片逐帧转绘 + B-逐帧逐像素结构重标定 + 深度3D-逐帧反投影白膜 + Blender-工程封装",
+    "active_route": "A-原片逐帧转绘 + B-逐帧逐像素结构重标定 + 深度3D-逐帧反投影白膜 + Blender-工程封装 + NAT-Blender原生addon全流程",
     "binding_gate": "G12",
-    "note": "G10/G11 属已作废的几何重建路线（v1–v5），其 PASS 仅代表文件与参数齐全、内容统计进容差，不代表画面还原。A/B、深度3D 与 Blender 工程封装均从原片逐帧生成，还原验收以 G12 逐帧结构保真为准。见 DEPRECATED-v5.md、transfer-report.md、transfer-b-report.md、depth3d-report.md 与 blender-whitemodel-report.md。"
+    "note": "G10/G11 属已作废的几何重建路线（v1–v5），其 PASS 仅代表文件与参数齐全、内容统计进容差，不代表画面还原。A/B、深度3D、Blender 工程封装与 NAT 原生 addon 均从原片逐帧生成，还原验收以 G12 逐帧结构保真为准。NAT 路线的深度估计、网格构建、相机对齐、渲染与导出全部在 Blender 进程内完成（见 video_to_3dwhite_addon.py）。见 DEPRECATED-v5.md、transfer-report.md、transfer-b-report.md、depth3d-report.md、blender-whitemodel-report.md 与 native-workflow-guide.md。"
   },
   "gates": [
     {
@@ -77,7 +77,7 @@
       "gate": "G12",
       "name": "转绘逐帧保真达标",
       "status": "PASS",
-      "detail": "转绘逐帧保真通过 (B/stylized:minStruct=0.9422; B/white:minStruct=0.9761; A/stylized:minStruct=0.9302; A/white:minStruct=0.9746; D3/white:minStruct=0.9972)"
+      "detail": "转绘逐帧保真通过 (B/stylized:minStruct=0.9422; B/white:minStruct=0.9761; NAT/white:minStruct=0.97; A/stylized:minStruct=0.9302; A/white:minStruct=0.9746; D3/white:minStruct=0.9972)"
     }
   ]
 }

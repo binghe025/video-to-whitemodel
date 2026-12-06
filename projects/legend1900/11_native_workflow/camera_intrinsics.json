@@ -1,0 +1,19 @@
+{
+  "width": 960,
+  "height": 408,
+  "fps": 25.0,
+  "frame_start": 1,
+  "frame_end": 230,
+  "fx": 864.0,
+  "fy": 864.0,
+  "cx": 479.5,
+  "cy": 203.5,
+  "depth_p2": 0.1370077782869339,
+  "depth_p98": 7.68049506187439,
+  "zmin": 0.8,
+  "zmax": 3.2,
+  "mesh_stride": 4,
+  "material_slot": 0,
+  "mode": "baked",
+  "coordinate": "camera: +X right, +Y down, +Z forward; surface normal toward -Z"
+}
