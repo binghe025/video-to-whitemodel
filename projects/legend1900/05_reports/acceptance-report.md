@@ -160,3 +160,13 @@
 - G12 保真：最低结构相关 **0.97**、中位 **0.9839**，阈值 0.85，PASS；反转时序负向验证 **−0.317**、FAIL、退出码 1。
 - 九点审计图：`11_native_workflow/final_native_p1..p3.png`；安装与操作说明：`05_reports/native-workflow-guide.md`。
 - **当前有效交付为 A + B + 深度3D + Blender 工程封装 + NAT 原生 addon 工作流**；v1–v5 几何重建仍全部作废。
+
+## 语义化几何白模版（2026-12-06，参考样例风格）
+
+- 用户提供 `comparison_video_25fps.mp4` 明确「3D白膜」形态：方块人（球头+方身）、简化道具、中性灰、地面、上原片下白模对比。此前 A/B/深度3D/NAT 都是逐帧像素或深度浮雕，形态不符。
+- 新增 `12_semantic/build_scene_semantic.py`，基于 v5 几何/动作结构改造；Workbench 中性灰阶渲染，明度差区分物体。
+- 交付：`12_semantic/semantic_whitemodel.blend`、`whitemodel.mp4`、`comparison_semantic.mp4`（960×816 上原片下白模，230 帧）、`render_frames/`（230 张）、`audit_p1..p3.png`。
+- 历史纠偏逐项落实：三角钢琴（非方桌）、两人并排坐、A 手在键盘/B 手扶琴面、持瓶饮酒、脸朝可判、环绕机位+倾斜、硬切仰拍抬手。
+- 关键修复：v5 身体 yaw ±70° 导致头部横移约 1m、两人出画；收敛到 ±18°，投影诊断确认两人均在画内。
+- 验收采用逐帧目视对比（非 G10/G11 统计闸门），经 7 轮迭代；详细局限见 `05_reports/semantic-whitemodel-report.md`。
+- **当前主交付为语义几何白模版**；A/B/深度3D/NAT 路线保留为不同技术路线，v1–v5 仍作废。

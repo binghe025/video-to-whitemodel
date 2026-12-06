@@ -154,6 +154,18 @@ B 原定义为 Blender 相机位姿/roll 重标定；用户要求 B 也按逐帧
 - G12 保真：最低结构相关 **0.97**、中位 **0.9839**，阈值 0.85，PASS；反转时序负向验证 **−0.317**，FAIL。
 - 安装、界面操作、后台命令与产物说明见 `projects/legend1900/05_reports/native-workflow-guide.md`。
 
+## 语义化几何白模工作流（当前交付，参考样例风格）
+
+用户提供参考视频 `comparison_video_25fps.mp4` 后明确：要的是这种**语义化几何白模**——方块人（球头+方身）、简化道具、中性灰材质、地面、按原片机位摆位，而非逐帧深度浮雕或像素转绘。据此重做 `legend1900`。
+
+- 脚本：`projects/legend1900/12_semantic/build_scene_semantic.py`，基于 v5 几何/动作结构改造。
+- 当前交付：`projects/legend1900/12_semantic/`，含 `semantic_whitemodel.blend`、`whitemodel.mp4`、`comparison_semantic.mp4`（960×816 上原片下白模）、`render_frames/`（230 张）、`audit_p1..p3.png`。
+- 结构：三角钢琴+掀盖+三腿、两人并排坐琴凳、A 手在键盘/B 手扶琴面、持瓶饮酒、硬切仰拍抬手；相机前方扇形移动+roll 还原环绕与倾斜。
+- 视觉：Workbench 中性灰阶、明度差区分物体、地面+深灰背景墙；材质全部去色。
+- 验收：逐帧目视对比（非统计闸门），经 7 轮迭代；诊断两人头部投影确认中段均入画。
+- 局限：动作幅度、钢琴掀盖突出度、球头 UV 网格线仍与参考样例有差距；属语义示意，不追求像素级还原。
+- 完整说明见 `projects/legend1900/05_reports/semantic-whitemodel-report.md`。
+
 ## 关键约束
 
 - 参考视频帧数必须等于时间轴结束帧；超时长或未指定参数在 `config.json` 中写明默认值。
