@@ -1,0 +1,24 @@
+{
+  "route": "B",
+  "name": "逐帧逐像素结构重标定",
+  "method": "每帧从原片逐像素估计局部法线/边缘/roll，用结构图重新标定明暗体积；不改构图、机位、人物位置、表情和手部动作",
+  "source": "projects/legend1900/01_reference/reference.mp4",
+  "fps": 25.0,
+  "total_frames": 230,
+  "width": 960,
+  "height": 408,
+  "start": 190,
+  "end": 190,
+  "frames": [
+    {
+      "frame": 190,
+      "time": 7.56,
+      "roll_deg": 1.27,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01043,
+      "gradient_energy": 0.06943,
+      "blur_score": 36.67
+    }
+  ]
+}
