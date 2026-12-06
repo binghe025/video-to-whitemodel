@@ -1,0 +1,2535 @@
+{
+  "source": "blender_projection",
+  "frames": {
+    "1": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.1941,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.3256
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.19941,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.6269
+        }
+      ]
+    },
+    "3": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.20314,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.32689
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.21213,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.6315
+        }
+      ]
+    },
+    "5": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21027,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.32729
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.2233,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.63187
+        }
+      ]
+    },
+    "7": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21508,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.32754
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23217,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.62832
+        }
+      ]
+    },
+    "9": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21731,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.32838
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.238,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.15,
+          "arm_raise": 0.0,
+          "center_x": 0.62136
+        }
+      ]
+    },
+    "11": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21686,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.16,
+          "arm_raise": 0.0,
+          "center_x": 0.33051
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.24014,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.16,
+          "arm_raise": 0.0,
+          "center_x": 0.61169
+        }
+      ]
+    },
+    "13": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21383,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.17,
+          "arm_raise": 0.0,
+          "center_x": 0.33453
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23814,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.17,
+          "arm_raise": 0.0,
+          "center_x": 0.60018
+        }
+      ]
+    },
+    "15": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21119,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.19,
+          "arm_raise": 0.0,
+          "center_x": 0.3423
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23478,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.19,
+          "arm_raise": 0.0,
+          "center_x": 0.58929
+        }
+      ]
+    },
+    "17": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.20752,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.21,
+          "arm_raise": 0.0,
+          "center_x": 0.35329
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.238,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.21,
+          "arm_raise": 0.05094,
+          "center_x": 0.58396
+        }
+      ]
+    },
+    "19": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.20202,
+          "head_top": 0.00026,
+          "head_cropped": true,
+          "lean_deg": 1.23,
+          "arm_raise": 0.0,
+          "center_x": 0.36713
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23547,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.23,
+          "arm_raise": 0.05643,
+          "center_x": 0.57881
+        }
+      ]
+    },
+    "21": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.20174,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.26,
+          "arm_raise": 0.0,
+          "center_x": 0.39165
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23743,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.26,
+          "arm_raise": 0.01038,
+          "center_x": 0.58978
+        }
+      ]
+    },
+    "23": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.20691,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.3,
+          "arm_raise": 0.0,
+          "center_x": 0.42101
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.25216,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.3,
+          "arm_raise": 0.0,
+          "center_x": 0.6118
+        }
+      ]
+    },
+    "25": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21046,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.35,
+          "arm_raise": 0.0,
+          "center_x": 0.44552
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.27091,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.35,
+          "arm_raise": 0.0,
+          "center_x": 0.62655
+        }
+      ]
+    },
+    "27": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.2115,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.4,
+          "arm_raise": 0.0,
+          "center_x": 0.46531
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.29088,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.4,
+          "arm_raise": 0.0,
+          "center_x": 0.63231
+        }
+      ]
+    },
+    "29": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21119,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.47,
+          "arm_raise": 0.0,
+          "center_x": 0.48166
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.30468,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.47,
+          "arm_raise": 0.0,
+          "center_x": 0.6258
+        }
+      ]
+    },
+    "31": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21129,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.54,
+          "arm_raise": 0.0,
+          "center_x": 0.49623
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.31124,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.54,
+          "arm_raise": 0.0,
+          "center_x": 0.60548
+        }
+      ]
+    },
+    "33": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.20732,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.62,
+          "arm_raise": 0.0,
+          "center_x": 0.50742
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.32915,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.62,
+          "arm_raise": 0.0,
+          "center_x": 0.56166
+        }
+      ]
+    },
+    "35": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21689,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.72,
+          "arm_raise": 0.0,
+          "center_x": 0.50737
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.33474,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.72,
+          "arm_raise": 0.0,
+          "center_x": 0.50841
+        }
+      ]
+    },
+    "37": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.32592,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.82,
+          "arm_raise": 0.0,
+          "center_x": 0.4526
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.22148,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.82,
+          "arm_raise": 0.0,
+          "center_x": 0.5068
+        }
+      ]
+    },
+    "39": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.33399,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.94,
+          "arm_raise": 0.0,
+          "center_x": 0.41512
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.23263,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 1.94,
+          "arm_raise": 0.0,
+          "center_x": 0.51306
+        }
+      ]
+    },
+    "41": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.34132,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.08,
+          "arm_raise": 0.0,
+          "center_x": 0.39534
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.24488,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.08,
+          "arm_raise": 0.0,
+          "center_x": 0.53559
+        }
+      ]
+    },
+    "43": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.34851,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.22,
+          "arm_raise": 0.0,
+          "center_x": 0.37911
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.25946,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.22,
+          "arm_raise": 0.0,
+          "center_x": 0.56759
+        }
+      ]
+    },
+    "45": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.3516,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.39,
+          "arm_raise": 0.0,
+          "center_x": 0.35898
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.27115,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.39,
+          "arm_raise": 0.0,
+          "center_x": 0.59381
+        }
+      ]
+    },
+    "47": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.3497,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.56,
+          "arm_raise": 0.0,
+          "center_x": 0.34067
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.27829,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.56,
+          "arm_raise": 0.0,
+          "center_x": 0.61486
+        }
+      ]
+    },
+    "49": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.35515,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.76,
+          "arm_raise": 0.0,
+          "center_x": 0.31509
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.27954,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.76,
+          "arm_raise": 0.0,
+          "center_x": 0.63184
+        }
+      ]
+    },
+    "51": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.3466,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.97,
+          "arm_raise": 0.0,
+          "center_x": 0.29823
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.27736,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 2.97,
+          "arm_raise": 0.0,
+          "center_x": 0.6478
+        }
+      ]
+    },
+    "53": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.32594,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 3.19,
+          "arm_raise": 0.0,
+          "center_x": 0.29404
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.27505,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 3.19,
+          "arm_raise": 0.0,
+          "center_x": 0.66614
+        }
+      ]
+    },
+    "55": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.29999,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 3.44,
+          "arm_raise": 0.0,
+          "center_x": 0.30253
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.26775,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 3.44,
+          "arm_raise": 0.0,
+          "center_x": 0.68591
+        }
+      ]
+    },
+    "57": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.0,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 3.74,
+          "arm_raise": 0.0,
+          "center_x": 0.0
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.2922,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 3.74,
+          "arm_raise": 0.0,
+          "center_x": 0.26836
+        }
+      ]
+    },
+    "59": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.0,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 4.14,
+          "arm_raise": 0.0,
+          "center_x": 0.0
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.0,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 4.14,
+          "arm_raise": 0.0,
+          "center_x": 0.0
+        }
+      ]
+    },
+    "61": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.0,
+          "head_top": 0.01931,
+          "head_cropped": true,
+          "lean_deg": 4.62,
+          "arm_raise": 0.0,
+          "center_x": 0.0
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.25,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 4.62,
+          "arm_raise": 1.49016,
+          "center_x": 0.25
+        }
+      ]
+    },
+    "63": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.25,
+          "head_top": 1.0,
+          "head_cropped": false,
+          "lean_deg": 5.19,
+          "arm_raise": 0.81482,
+          "center_x": 0.25
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 5.19,
+          "arm_raise": 0.33831,
+          "center_x": 0.5
+        }
+      ]
+    },
+    "65": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 5.84,
+          "arm_raise": 0.25293,
+          "center_x": 0.5
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 5.84,
+          "arm_raise": 0.21595,
+          "center_x": 0.5
+        }
+      ]
+    },
+    "67": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 6.56,
+          "arm_raise": 0.1799,
+          "center_x": 0.5
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 6.56,
+          "arm_raise": 0.19593,
+          "center_x": 0.5
+        }
+      ]
+    },
+    "69": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 7.35,
+          "arm_raise": 0.17461,
+          "center_x": 0.5
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 7.35,
+          "arm_raise": 0.23779,
+          "center_x": 0.5
+        }
+      ]
+    },
+    "71": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 8.21,
+          "arm_raise": 0.22372,
+          "center_x": 0.5
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 8.21,
+          "arm_raise": 0.47579,
+          "center_x": 0.5
+        }
+      ]
+    },
+    "73": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.0,
+          "head_top": 0.5,
+          "head_cropped": false,
+          "lean_deg": 9.13,
+          "arm_raise": 0.47453,
+          "center_x": 0.5
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.5,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 9.13,
+          "arm_raise": 0.0,
+          "center_x": 0.75
+        }
+      ]
+    },
+    "75": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.5,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 10.11,
+          "arm_raise": 0.0,
+          "center_x": 0.75
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.0,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 10.11,
+          "arm_raise": 0.0,
+          "center_x": 1.0
+        }
+      ]
+    },
+    "77": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.09036,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 11.15,
+          "arm_raise": 0.0,
+          "center_x": 0.95482
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.0,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 11.15,
+          "arm_raise": 0.0,
+          "center_x": 1.0
+        }
+      ]
+    },
+    "79": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.24436,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 12.23,
+          "arm_raise": 0.0,
+          "center_x": 0.60182
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.1774,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 12.23,
+          "arm_raise": 0.0,
+          "center_x": 0.9113
+        }
+      ]
+    },
+    "81": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.24948,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 13.35,
+          "arm_raise": 0.0,
+          "center_x": 0.4007
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.38755,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 13.35,
+          "arm_raise": 0.0,
+          "center_x": 0.79929
+        }
+      ]
+    },
+    "83": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.24284,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 14.51,
+          "arm_raise": 0.0,
+          "center_x": 0.42382
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.38625,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 14.51,
+          "arm_raise": 0.0,
+          "center_x": 0.80688
+        }
+      ]
+    },
+    "85": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.24582,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 15.71,
+          "arm_raise": 0.0,
+          "center_x": 0.44213
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.37926,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 15.71,
+          "arm_raise": 0.0,
+          "center_x": 0.81037
+        }
+      ]
+    },
+    "87": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.24516,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 16.94,
+          "arm_raise": 0.0,
+          "center_x": 0.46064
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.37346,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 16.94,
+          "arm_raise": 0.0,
+          "center_x": 0.81327
+        }
+      ]
+    },
+    "89": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.23878,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 18.2,
+          "arm_raise": 0.0,
+          "center_x": 0.47845
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.36883,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 18.2,
+          "arm_raise": 0.0,
+          "center_x": 0.81559
+        }
+      ]
+    },
+    "91": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.22485,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 19.47,
+          "arm_raise": 0.0,
+          "center_x": 0.49445
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.38226,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 19.47,
+          "arm_raise": 0.0,
+          "center_x": 0.80887
+        }
+      ]
+    },
+    "93": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.23065,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 20.77,
+          "arm_raise": 0.0,
+          "center_x": 0.50661
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.42049,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 20.77,
+          "arm_raise": 0.0,
+          "center_x": 0.78975
+        }
+      ]
+    },
+    "95": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.24986,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 22.08,
+          "arm_raise": 0.0,
+          "center_x": 0.51292
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.45861,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 22.08,
+          "arm_raise": 0.0,
+          "center_x": 0.77069
+        }
+      ]
+    },
+    "97": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.28042,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 23.39,
+          "arm_raise": 0.0,
+          "center_x": 0.52754
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.49463,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 23.39,
+          "arm_raise": 0.0,
+          "center_x": 0.75269
+        }
+      ]
+    },
+    "99": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.2999,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 24.71,
+          "arm_raise": 0.0,
+          "center_x": 0.54004
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.52685,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 24.71,
+          "arm_raise": 0.0,
+          "center_x": 0.73657
+        }
+      ]
+    },
+    "101": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.30734,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 26.03,
+          "arm_raise": 0.0,
+          "center_x": 0.55031
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.55402,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 26.03,
+          "arm_raise": 0.0,
+          "center_x": 0.72299
+        }
+      ]
+    },
+    "103": {
+      "persons": [
+        {
+          "name": "B",
+          "bbox_area": 0.30384,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 27.34,
+          "arm_raise": 0.0,
+          "center_x": 0.55887
+        },
+        {
+          "name": "A",
+          "bbox_area": 0.57536,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 27.34,
+          "arm_raise": 0.0,
+          "center_x": 0.71232
+        }
+      ]
+    },
+    "105": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.70802,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 28.65,
+          "arm_raise": 0.0,
+          "center_x": 0.35401
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.31313,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 28.65,
+          "arm_raise": 0.0,
+          "center_x": 0.53586
+        }
+      ]
+    },
+    "107": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.0982,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 29.88,
+          "arm_raise": 0.0,
+          "center_x": 0.0491
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.3775,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 29.88,
+          "arm_raise": 0.0,
+          "center_x": 0.32413
+        }
+      ]
+    },
+    "109": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22149,
+          "head_top": 0.03157,
+          "head_cropped": false,
+          "lean_deg": 30.75,
+          "arm_raise": 0.0,
+          "center_x": 0.11436
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.29976,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 30.75,
+          "arm_raise": 0.0,
+          "center_x": 0.4067
+        }
+      ]
+    },
+    "111": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23511,
+          "head_top": 0.08279,
+          "head_cropped": false,
+          "lean_deg": 31.02,
+          "arm_raise": 0.0,
+          "center_x": 0.26337
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23643,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.02,
+          "arm_raise": 0.0,
+          "center_x": 0.53896
+        }
+      ]
+    },
+    "113": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23524,
+          "head_top": 0.08333,
+          "head_cropped": false,
+          "lean_deg": 31.18,
+          "arm_raise": 0.0,
+          "center_x": 0.2626
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23693,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.18,
+          "arm_raise": 0.0,
+          "center_x": 0.53846
+        }
+      ]
+    },
+    "115": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23525,
+          "head_top": 0.08376,
+          "head_cropped": false,
+          "lean_deg": 31.32,
+          "arm_raise": 0.0,
+          "center_x": 0.26193
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23735,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.32,
+          "arm_raise": 0.0,
+          "center_x": 0.538
+        }
+      ]
+    },
+    "117": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23516,
+          "head_top": 0.08409,
+          "head_cropped": false,
+          "lean_deg": 31.44,
+          "arm_raise": 0.0,
+          "center_x": 0.26136
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23769,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.44,
+          "arm_raise": 0.0,
+          "center_x": 0.53756
+        }
+      ]
+    },
+    "119": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23499,
+          "head_top": 0.08431,
+          "head_cropped": false,
+          "lean_deg": 31.55,
+          "arm_raise": 0.0,
+          "center_x": 0.26087
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23812,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.55,
+          "arm_raise": 0.0,
+          "center_x": 0.53723
+        }
+      ]
+    },
+    "121": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23474,
+          "head_top": 0.08444,
+          "head_cropped": false,
+          "lean_deg": 31.65,
+          "arm_raise": 0.0,
+          "center_x": 0.26046
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23854,
+          "head_top": 8e-05,
+          "head_cropped": true,
+          "lean_deg": 31.65,
+          "arm_raise": 0.0,
+          "center_x": 0.53697
+        }
+      ]
+    },
+    "123": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23442,
+          "head_top": 0.08449,
+          "head_cropped": false,
+          "lean_deg": 31.73,
+          "arm_raise": 0.0,
+          "center_x": 0.26013
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23883,
+          "head_top": 0.00029,
+          "head_cropped": true,
+          "lean_deg": 31.73,
+          "arm_raise": 0.0,
+          "center_x": 0.53672
+        }
+      ]
+    },
+    "125": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23403,
+          "head_top": 0.08445,
+          "head_cropped": false,
+          "lean_deg": 31.81,
+          "arm_raise": 0.0,
+          "center_x": 0.25988
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23907,
+          "head_top": 0.00044,
+          "head_cropped": true,
+          "lean_deg": 31.81,
+          "arm_raise": 0.0,
+          "center_x": 0.53648
+        }
+      ]
+    },
+    "127": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23358,
+          "head_top": 0.08434,
+          "head_cropped": false,
+          "lean_deg": 31.87,
+          "arm_raise": 0.0,
+          "center_x": 0.25969
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23924,
+          "head_top": 0.00052,
+          "head_cropped": true,
+          "lean_deg": 31.87,
+          "arm_raise": 0.0,
+          "center_x": 0.53625
+        }
+      ]
+    },
+    "129": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23308,
+          "head_top": 0.08416,
+          "head_cropped": false,
+          "lean_deg": 31.92,
+          "arm_raise": 0.0,
+          "center_x": 0.25956
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23935,
+          "head_top": 0.00055,
+          "head_cropped": true,
+          "lean_deg": 31.92,
+          "arm_raise": 0.0,
+          "center_x": 0.53602
+        }
+      ]
+    },
+    "131": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23261,
+          "head_top": 0.0835,
+          "head_cropped": false,
+          "lean_deg": 31.96,
+          "arm_raise": 0.0,
+          "center_x": 0.25948
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23932,
+          "head_top": 0.00055,
+          "head_cropped": true,
+          "lean_deg": 31.96,
+          "arm_raise": 0.0,
+          "center_x": 0.53589
+        }
+      ]
+    },
+    "133": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23217,
+          "head_top": 0.08236,
+          "head_cropped": false,
+          "lean_deg": 32.0,
+          "arm_raise": 0.0,
+          "center_x": 0.25942
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23918,
+          "head_top": 0.00054,
+          "head_cropped": true,
+          "lean_deg": 32.0,
+          "arm_raise": 0.0,
+          "center_x": 0.53583
+        }
+      ]
+    },
+    "135": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23183,
+          "head_top": 0.08117,
+          "head_cropped": false,
+          "lean_deg": 32.03,
+          "arm_raise": 0.0,
+          "center_x": 0.25946
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23901,
+          "head_top": 0.00048,
+          "head_cropped": true,
+          "lean_deg": 32.03,
+          "arm_raise": 0.0,
+          "center_x": 0.53578
+        }
+      ]
+    },
+    "137": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23165,
+          "head_top": 0.07994,
+          "head_cropped": false,
+          "lean_deg": 32.05,
+          "arm_raise": 0.0,
+          "center_x": 0.25974
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23881,
+          "head_top": 0.00037,
+          "head_cropped": true,
+          "lean_deg": 32.05,
+          "arm_raise": 0.0,
+          "center_x": 0.53574
+        }
+      ]
+    },
+    "139": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23112,
+          "head_top": 0.07867,
+          "head_cropped": false,
+          "lean_deg": 32.06,
+          "arm_raise": 0.0,
+          "center_x": 0.26004
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23857,
+          "head_top": 0.00023,
+          "head_cropped": true,
+          "lean_deg": 32.06,
+          "arm_raise": 0.0,
+          "center_x": 0.5357
+        }
+      ]
+    },
+    "141": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23055,
+          "head_top": 0.07739,
+          "head_cropped": false,
+          "lean_deg": 32.07,
+          "arm_raise": 0.0,
+          "center_x": 0.26037
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23831,
+          "head_top": 6e-05,
+          "head_cropped": true,
+          "lean_deg": 32.07,
+          "arm_raise": 0.0,
+          "center_x": 0.53566
+        }
+      ]
+    },
+    "143": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22994,
+          "head_top": 0.07608,
+          "head_cropped": false,
+          "lean_deg": 32.08,
+          "arm_raise": 0.0,
+          "center_x": 0.26071
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23798,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.08,
+          "arm_raise": 0.0,
+          "center_x": 0.53563
+        }
+      ]
+    },
+    "145": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.2293,
+          "head_top": 0.07476,
+          "head_cropped": false,
+          "lean_deg": 32.08,
+          "arm_raise": 0.0,
+          "center_x": 0.26107
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23761,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.08,
+          "arm_raise": 0.0,
+          "center_x": 0.53559
+        }
+      ]
+    },
+    "147": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22863,
+          "head_top": 0.07343,
+          "head_cropped": false,
+          "lean_deg": 32.09,
+          "arm_raise": 0.0,
+          "center_x": 0.26146
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.2372,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.09,
+          "arm_raise": 0.0,
+          "center_x": 0.53555
+        }
+      ]
+    },
+    "149": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22794,
+          "head_top": 0.07211,
+          "head_cropped": false,
+          "lean_deg": 32.09,
+          "arm_raise": 0.0,
+          "center_x": 0.26186
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23676,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.09,
+          "arm_raise": 0.0,
+          "center_x": 0.5355
+        }
+      ]
+    },
+    "151": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22743,
+          "head_top": 0.07121,
+          "head_cropped": false,
+          "lean_deg": 32.09,
+          "arm_raise": 0.0,
+          "center_x": 0.26221
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23651,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.09,
+          "arm_raise": 0.0,
+          "center_x": 0.53546
+        }
+      ]
+    },
+    "153": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22713,
+          "head_top": 0.07074,
+          "head_cropped": false,
+          "lean_deg": 32.08,
+          "arm_raise": 0.0,
+          "center_x": 0.26252
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23645,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.08,
+          "arm_raise": 0.0,
+          "center_x": 0.53543
+        }
+      ]
+    },
+    "155": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22681,
+          "head_top": 0.07025,
+          "head_cropped": false,
+          "lean_deg": 32.08,
+          "arm_raise": 0.0,
+          "center_x": 0.26284
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23637,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.08,
+          "arm_raise": 0.0,
+          "center_x": 0.53541
+        }
+      ]
+    },
+    "157": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22646,
+          "head_top": 0.06975,
+          "head_cropped": false,
+          "lean_deg": 32.07,
+          "arm_raise": 0.0,
+          "center_x": 0.26317
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23626,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.07,
+          "arm_raise": 0.0,
+          "center_x": 0.53538
+        }
+      ]
+    },
+    "159": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22608,
+          "head_top": 0.0692,
+          "head_cropped": false,
+          "lean_deg": 32.06,
+          "arm_raise": 0.0,
+          "center_x": 0.26352
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23612,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.06,
+          "arm_raise": 0.0,
+          "center_x": 0.53536
+        }
+      ]
+    },
+    "161": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22567,
+          "head_top": 0.06861,
+          "head_cropped": false,
+          "lean_deg": 32.03,
+          "arm_raise": 0.0,
+          "center_x": 0.26389
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23593,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.03,
+          "arm_raise": 0.0,
+          "center_x": 0.53536
+        }
+      ]
+    },
+    "163": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22523,
+          "head_top": 0.06796,
+          "head_cropped": false,
+          "lean_deg": 32.0,
+          "arm_raise": 0.0,
+          "center_x": 0.26429
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.2357,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 32.0,
+          "arm_raise": 0.0,
+          "center_x": 0.53537
+        }
+      ]
+    },
+    "165": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22475,
+          "head_top": 0.06724,
+          "head_cropped": false,
+          "lean_deg": 31.96,
+          "arm_raise": 0.0,
+          "center_x": 0.26471
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23543,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.96,
+          "arm_raise": 0.0,
+          "center_x": 0.53539
+        }
+      ]
+    },
+    "167": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22423,
+          "head_top": 0.06644,
+          "head_cropped": false,
+          "lean_deg": 31.9,
+          "arm_raise": 0.0,
+          "center_x": 0.26515
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.2351,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.9,
+          "arm_raise": 0.0,
+          "center_x": 0.53545
+        }
+      ]
+    },
+    "169": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22367,
+          "head_top": 0.06555,
+          "head_cropped": false,
+          "lean_deg": 31.82,
+          "arm_raise": 0.0,
+          "center_x": 0.26563
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23471,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.82,
+          "arm_raise": 0.0,
+          "center_x": 0.53552
+        }
+      ]
+    },
+    "171": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22266,
+          "head_top": 0.06329,
+          "head_cropped": false,
+          "lean_deg": 31.73,
+          "arm_raise": 0.0,
+          "center_x": 0.26618
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23377,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.73,
+          "arm_raise": 0.0,
+          "center_x": 0.53568
+        }
+      ]
+    },
+    "173": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22119,
+          "head_top": 0.05969,
+          "head_cropped": false,
+          "lean_deg": 31.62,
+          "arm_raise": 0.0,
+          "center_x": 0.26683
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23225,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.62,
+          "arm_raise": 0.0,
+          "center_x": 0.53591
+        }
+      ]
+    },
+    "175": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21964,
+          "head_top": 0.056,
+          "head_cropped": false,
+          "lean_deg": 31.48,
+          "arm_raise": 0.0,
+          "center_x": 0.26752
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.23064,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.48,
+          "arm_raise": 0.0,
+          "center_x": 0.53619
+        }
+      ]
+    },
+    "177": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21801,
+          "head_top": 0.05222,
+          "head_cropped": false,
+          "lean_deg": 31.33,
+          "arm_raise": 0.0,
+          "center_x": 0.26827
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.22945,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.33,
+          "arm_raise": 0.0,
+          "center_x": 0.53678
+        }
+      ]
+    },
+    "179": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21629,
+          "head_top": 0.04834,
+          "head_cropped": false,
+          "lean_deg": 31.14,
+          "arm_raise": 0.0,
+          "center_x": 0.26908
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.22822,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 31.14,
+          "arm_raise": 0.0,
+          "center_x": 0.53745
+        }
+      ]
+    },
+    "181": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21447,
+          "head_top": 0.04437,
+          "head_cropped": false,
+          "lean_deg": 30.93,
+          "arm_raise": 0.0,
+          "center_x": 0.26995
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.22692,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 30.93,
+          "arm_raise": 0.0,
+          "center_x": 0.5382
+        }
+      ]
+    },
+    "183": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21254,
+          "head_top": 0.0403,
+          "head_cropped": false,
+          "lean_deg": 30.7,
+          "arm_raise": 0.0,
+          "center_x": 0.27088
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.22555,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 30.7,
+          "arm_raise": 0.0,
+          "center_x": 0.53903
+        }
+      ]
+    },
+    "185": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.21049,
+          "head_top": 0.03613,
+          "head_cropped": false,
+          "lean_deg": 30.43,
+          "arm_raise": 0.0,
+          "center_x": 0.27189
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.22411,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 30.43,
+          "arm_raise": 0.0,
+          "center_x": 0.53996
+        }
+      ]
+    },
+    "187": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.2083,
+          "head_top": 0.03186,
+          "head_cropped": false,
+          "lean_deg": 30.13,
+          "arm_raise": 0.0,
+          "center_x": 0.27297
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.22258,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 30.13,
+          "arm_raise": 0.0,
+          "center_x": 0.54098
+        }
+      ]
+    },
+    "189": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.20595,
+          "head_top": 0.02751,
+          "head_cropped": false,
+          "lean_deg": 29.79,
+          "arm_raise": 0.0,
+          "center_x": 0.27414
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.22097,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": 29.79,
+          "arm_raise": 0.0,
+          "center_x": 0.54212
+        }
+      ]
+    },
+    "191": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23924,
+          "head_top": 0.15115,
+          "head_cropped": false,
+          "lean_deg": -7.04,
+          "arm_raise": 0.19207,
+          "center_x": 0.23164
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.37097,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -7.04,
+          "arm_raise": 0.17736,
+          "center_x": 0.62605
+        }
+      ]
+    },
+    "193": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23598,
+          "head_top": 0.14573,
+          "head_cropped": false,
+          "lean_deg": -7.35,
+          "arm_raise": 0.19256,
+          "center_x": 0.23137
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.37189,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -7.35,
+          "arm_raise": 0.17644,
+          "center_x": 0.62819
+        }
+      ]
+    },
+    "195": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.23285,
+          "head_top": 0.14004,
+          "head_cropped": false,
+          "lean_deg": -7.63,
+          "arm_raise": 0.19298,
+          "center_x": 0.2311
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.37085,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -7.63,
+          "arm_raise": 0.17568,
+          "center_x": 0.62953
+        }
+      ]
+    },
+    "197": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22981,
+          "head_top": 0.13409,
+          "head_cropped": false,
+          "lean_deg": -7.88,
+          "arm_raise": 0.19334,
+          "center_x": 0.23086
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.36818,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -7.88,
+          "arm_raise": 0.1751,
+          "center_x": 0.63021
+        }
+      ]
+    },
+    "199": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22702,
+          "head_top": 0.12791,
+          "head_cropped": false,
+          "lean_deg": -8.1,
+          "arm_raise": 0.19368,
+          "center_x": 0.23073
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.36418,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -8.1,
+          "arm_raise": 0.1747,
+          "center_x": 0.63036
+        }
+      ]
+    },
+    "201": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22641,
+          "head_top": 0.12151,
+          "head_cropped": false,
+          "lean_deg": -8.29,
+          "arm_raise": 0.19399,
+          "center_x": 0.23184
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.3591,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -8.29,
+          "arm_raise": 0.17446,
+          "center_x": 0.63009
+        }
+      ]
+    },
+    "203": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22584,
+          "head_top": 0.11493,
+          "head_cropped": false,
+          "lean_deg": -8.46,
+          "arm_raise": 0.19429,
+          "center_x": 0.23295
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.3532,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -8.46,
+          "arm_raise": 0.17437,
+          "center_x": 0.6295
+        }
+      ]
+    },
+    "205": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.2253,
+          "head_top": 0.10818,
+          "head_cropped": false,
+          "lean_deg": -8.61,
+          "arm_raise": 0.19458,
+          "center_x": 0.23407
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.3467,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -8.61,
+          "arm_raise": 0.1744,
+          "center_x": 0.62871
+        }
+      ]
+    },
+    "207": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22477,
+          "head_top": 0.10129,
+          "head_cropped": false,
+          "lean_deg": -8.73,
+          "arm_raise": 0.19486,
+          "center_x": 0.23518
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.33984,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -8.73,
+          "arm_raise": 0.17453,
+          "center_x": 0.6278
+        }
+      ]
+    },
+    "209": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22425,
+          "head_top": 0.09431,
+          "head_cropped": false,
+          "lean_deg": -8.84,
+          "arm_raise": 0.19513,
+          "center_x": 0.2363
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.33285,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -8.84,
+          "arm_raise": 0.17473,
+          "center_x": 0.62687
+        }
+      ]
+    },
+    "211": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.2237,
+          "head_top": 0.09155,
+          "head_cropped": false,
+          "lean_deg": -8.92,
+          "arm_raise": 0.19517,
+          "center_x": 0.23689
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.33026,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -8.92,
+          "arm_raise": 0.17462,
+          "center_x": 0.62678
+        }
+      ]
+    },
+    "213": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22317,
+          "head_top": 0.09305,
+          "head_cropped": false,
+          "lean_deg": -8.99,
+          "arm_raise": 0.195,
+          "center_x": 0.23689
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.33234,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -8.99,
+          "arm_raise": 0.17418,
+          "center_x": 0.62764
+        }
+      ]
+    },
+    "215": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22271,
+          "head_top": 0.0945,
+          "head_cropped": false,
+          "lean_deg": -9.05,
+          "arm_raise": 0.19487,
+          "center_x": 0.23681
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.33485,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -9.05,
+          "arm_raise": 0.17378,
+          "center_x": 0.62871
+        }
+      ]
+    },
+    "217": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.2223,
+          "head_top": 0.09589,
+          "head_cropped": false,
+          "lean_deg": -9.09,
+          "arm_raise": 0.19477,
+          "center_x": 0.23668
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.33761,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -9.09,
+          "arm_raise": 0.17344,
+          "center_x": 0.62991
+        }
+      ]
+    },
+    "219": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22194,
+          "head_top": 0.09722,
+          "head_cropped": false,
+          "lean_deg": -9.12,
+          "arm_raise": 0.1947,
+          "center_x": 0.23651
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.34046,
+          "head_top": 0.0,
+          "head_cropped": true,
+          "lean_deg": -9.12,
+          "arm_raise": 0.17314,
+          "center_x": 0.63118
+        }
+      ]
+    },
+    "221": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22162,
+          "head_top": 0.09847,
+          "head_cropped": false,
+          "lean_deg": -9.14,
+          "arm_raise": 0.19466,
+          "center_x": 0.23631
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.34275,
+          "head_top": 0.00137,
+          "head_cropped": true,
+          "lean_deg": -9.14,
+          "arm_raise": 0.1729,
+          "center_x": 0.63246
+        }
+      ]
+    },
+    "223": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22135,
+          "head_top": 0.09964,
+          "head_cropped": false,
+          "lean_deg": -9.16,
+          "arm_raise": 0.19466,
+          "center_x": 0.23611
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.34455,
+          "head_top": 0.00347,
+          "head_cropped": true,
+          "lean_deg": -9.16,
+          "arm_raise": 0.17273,
+          "center_x": 0.63368
+        }
+      ]
+    },
+    "225": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22111,
+          "head_top": 0.10071,
+          "head_cropped": false,
+          "lean_deg": -9.16,
+          "arm_raise": 0.19469,
+          "center_x": 0.23593
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.34604,
+          "head_top": 0.00537,
+          "head_cropped": true,
+          "lean_deg": -9.16,
+          "arm_raise": 0.17261,
+          "center_x": 0.63477
+        }
+      ]
+    },
+    "227": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22091,
+          "head_top": 0.10168,
+          "head_cropped": false,
+          "lean_deg": -9.17,
+          "arm_raise": 0.19475,
+          "center_x": 0.23579
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.34757,
+          "head_top": 0.00575,
+          "head_cropped": true,
+          "lean_deg": -9.17,
+          "arm_raise": 0.17256,
+          "center_x": 0.63568
+        }
+      ]
+    },
+    "229": {
+      "persons": [
+        {
+          "name": "A",
+          "bbox_area": 0.22074,
+          "head_top": 0.10253,
+          "head_cropped": false,
+          "lean_deg": -9.17,
+          "arm_raise": 0.19485,
+          "center_x": 0.2357
+        },
+        {
+          "name": "B",
+          "bbox_area": 0.34845,
+          "head_top": 0.00628,
+          "head_cropped": true,
+          "lean_deg": -9.17,
+          "arm_raise": 0.17258,
+          "center_x": 0.63634
+        }
+      ]
+    }
+  }
+}

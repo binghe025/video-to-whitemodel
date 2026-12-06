@@ -1,0 +1,42 @@
+{
+  "project": "example",
+  "passed": false,
+  "gates": [
+    {
+      "gate": "G1",
+      "name": "输入就绪",
+      "status": "FAIL",
+      "detail": "参考视频已放入 01_reference"
+    },
+    {
+      "gate": "G2",
+      "name": "分镜拆解完成",
+      "status": "FAIL",
+      "detail": "shot-plan.md 与关键帧同时存在"
+    },
+    {
+      "gate": "G3",
+      "name": "白模工程完成",
+      "status": "FAIL",
+      "detail": "存在可编辑 .blend"
+    },
+    {
+      "gate": "G4",
+      "name": "白模渲染完整",
+      "status": "FAIL",
+      "detail": "PNG 0 帧 / 计划 0 帧"
+    },
+    {
+      "gate": "G5",
+      "name": "视频编码完成",
+      "status": "FAIL",
+      "detail": "存在 white_model.mp4"
+    },
+    {
+      "gate": "G6",
+      "name": "验收记录齐全",
+      "status": "FAIL",
+      "detail": "对比、验收、提示词三份文档已填写且无占位符"
+    }
+  ]
+}

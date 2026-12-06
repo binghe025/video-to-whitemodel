@@ -1,0 +1,351 @@
+{
+  "fps": 25.0,
+  "total_frames": 230,
+  "method": "HoughLinesP near-vertical weighted median + frame diff",
+  "samples": [
+    {
+      "frame": 1,
+      "time": 0.0,
+      "roll_deg": -1.51,
+      "lines": 8,
+      "confidence": "medium"
+    },
+    {
+      "frame": 6,
+      "time": 0.2,
+      "roll_deg": -1.68,
+      "lines": 4,
+      "confidence": "low"
+    },
+    {
+      "frame": 11,
+      "time": 0.4,
+      "roll_deg": 0.0,
+      "lines": 4,
+      "confidence": "low"
+    },
+    {
+      "frame": 16,
+      "time": 0.6,
+      "roll_deg": 0.0,
+      "lines": 3,
+      "confidence": "low"
+    },
+    {
+      "frame": 21,
+      "time": 0.8,
+      "roll_deg": -6.24,
+      "lines": 3,
+      "confidence": "low"
+    },
+    {
+      "frame": 26,
+      "time": 1.0,
+      "roll_deg": null,
+      "lines": 0,
+      "confidence": "low"
+    },
+    {
+      "frame": 31,
+      "time": 1.2,
+      "roll_deg": null,
+      "lines": 2,
+      "confidence": "low"
+    },
+    {
+      "frame": 36,
+      "time": 1.4,
+      "roll_deg": 4.76,
+      "lines": 5,
+      "confidence": "medium"
+    },
+    {
+      "frame": 41,
+      "time": 1.6,
+      "roll_deg": 0.0,
+      "lines": 10,
+      "confidence": "medium"
+    },
+    {
+      "frame": 46,
+      "time": 1.8,
+      "roll_deg": -8.13,
+      "lines": 6,
+      "confidence": "medium"
+    },
+    {
+      "frame": 51,
+      "time": 2.0,
+      "roll_deg": -7.68,
+      "lines": 7,
+      "confidence": "medium"
+    },
+    {
+      "frame": 56,
+      "time": 2.2,
+      "roll_deg": null,
+      "lines": 2,
+      "confidence": "low"
+    },
+    {
+      "frame": 61,
+      "time": 2.4,
+      "roll_deg": null,
+      "lines": 2,
+      "confidence": "low"
+    },
+    {
+      "frame": 66,
+      "time": 2.6,
+      "roll_deg": null,
+      "lines": 2,
+      "confidence": "low"
+    },
+    {
+      "frame": 71,
+      "time": 2.8,
+      "roll_deg": null,
+      "lines": 0,
+      "confidence": "low"
+    },
+    {
+      "frame": 76,
+      "time": 3.0,
+      "roll_deg": -6.71,
+      "lines": 5,
+      "confidence": "medium"
+    },
+    {
+      "frame": 81,
+      "time": 3.2,
+      "roll_deg": -4.86,
+      "lines": 5,
+      "confidence": "medium"
+    },
+    {
+      "frame": 86,
+      "time": 3.4,
+      "roll_deg": -3.58,
+      "lines": 8,
+      "confidence": "medium"
+    },
+    {
+      "frame": 91,
+      "time": 3.6,
+      "roll_deg": -1.74,
+      "lines": 14,
+      "confidence": "medium"
+    },
+    {
+      "frame": 96,
+      "time": 3.8,
+      "roll_deg": -1.47,
+      "lines": 8,
+      "confidence": "medium"
+    },
+    {
+      "frame": 101,
+      "time": 4.0,
+      "roll_deg": -0.68,
+      "lines": 7,
+      "confidence": "medium"
+    },
+    {
+      "frame": 106,
+      "time": 4.2,
+      "roll_deg": 0.0,
+      "lines": 6,
+      "confidence": "medium"
+    },
+    {
+      "frame": 111,
+      "time": 4.4,
+      "roll_deg": -6.71,
+      "lines": 10,
+      "confidence": "medium"
+    },
+    {
+      "frame": 116,
+      "time": 4.6,
+      "roll_deg": -5.31,
+      "lines": 12,
+      "confidence": "medium"
+    },
+    {
+      "frame": 121,
+      "time": 4.8,
+      "roll_deg": -6.24,
+      "lines": 5,
+      "confidence": "medium"
+    },
+    {
+      "frame": 126,
+      "time": 5.0,
+      "roll_deg": -4.61,
+      "lines": 7,
+      "confidence": "medium"
+    },
+    {
+      "frame": 131,
+      "time": 5.2,
+      "roll_deg": null,
+      "lines": 0,
+      "confidence": "low"
+    },
+    {
+      "frame": 136,
+      "time": 5.4,
+      "roll_deg": -1.64,
+      "lines": 3,
+      "confidence": "low"
+    },
+    {
+      "frame": 141,
+      "time": 5.6,
+      "roll_deg": null,
+      "lines": 0,
+      "confidence": "low"
+    },
+    {
+      "frame": 146,
+      "time": 5.8,
+      "roll_deg": null,
+      "lines": 0,
+      "confidence": "low"
+    },
+    {
+      "frame": 151,
+      "time": 6.0,
+      "roll_deg": null,
+      "lines": 2,
+      "confidence": "low"
+    },
+    {
+      "frame": 156,
+      "time": 6.2,
+      "roll_deg": null,
+      "lines": 2,
+      "confidence": "low"
+    },
+    {
+      "frame": 161,
+      "time": 6.4,
+      "roll_deg": null,
+      "lines": 1,
+      "confidence": "low"
+    },
+    {
+      "frame": 166,
+      "time": 6.6,
+      "roll_deg": 0.0,
+      "lines": 3,
+      "confidence": "low"
+    },
+    {
+      "frame": 171,
+      "time": 6.8,
+      "roll_deg": 0.0,
+      "lines": 6,
+      "confidence": "medium"
+    },
+    {
+      "frame": 176,
+      "time": 7.0,
+      "roll_deg": 1.27,
+      "lines": 3,
+      "confidence": "low"
+    },
+    {
+      "frame": 181,
+      "time": 7.2,
+      "roll_deg": 0.0,
+      "lines": 5,
+      "confidence": "medium"
+    },
+    {
+      "frame": 186,
+      "time": 7.4,
+      "roll_deg": 3.18,
+      "lines": 3,
+      "confidence": "low"
+    },
+    {
+      "frame": 191,
+      "time": 7.6,
+      "roll_deg": -19.25,
+      "lines": 6,
+      "confidence": "medium"
+    },
+    {
+      "frame": 196,
+      "time": 7.8,
+      "roll_deg": -10.18,
+      "lines": 5,
+      "confidence": "medium"
+    },
+    {
+      "frame": 201,
+      "time": 8.0,
+      "roll_deg": -22.17,
+      "lines": 4,
+      "confidence": "low"
+    },
+    {
+      "frame": 206,
+      "time": 8.2,
+      "roll_deg": -23.11,
+      "lines": 4,
+      "confidence": "low"
+    },
+    {
+      "frame": 211,
+      "time": 8.4,
+      "roll_deg": null,
+      "lines": 2,
+      "confidence": "low"
+    },
+    {
+      "frame": 216,
+      "time": 8.6,
+      "roll_deg": -10.01,
+      "lines": 5,
+      "confidence": "medium"
+    },
+    {
+      "frame": 221,
+      "time": 8.8,
+      "roll_deg": -1.64,
+      "lines": 3,
+      "confidence": "low"
+    },
+    {
+      "frame": 226,
+      "time": 9.0,
+      "roll_deg": null,
+      "lines": 2,
+      "confidence": "low"
+    }
+  ],
+  "hard_cut_candidates": [
+    {
+      "frame": 115,
+      "time": 4.6,
+      "diff": 53.18
+    },
+    {
+      "frame": 150,
+      "time": 6.0,
+      "diff": 51.05
+    },
+    {
+      "frame": 155,
+      "time": 6.2,
+      "diff": 57.98
+    },
+    {
+      "frame": 190,
+      "time": 7.6,
+      "diff": 52.26
+    }
+  ]
+}

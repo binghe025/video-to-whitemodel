@@ -1,0 +1,8 @@
+{
+  "fps": 24,
+  "resolution": "960x540",
+  "start_frame": 1,
+  "white_model": true,
+  "note": "未指定参数时采用 24fps / 960x540 / 第1帧起；按实际参考视频修正。",
+  "project": "example"
+}

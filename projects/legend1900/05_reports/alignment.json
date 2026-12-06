@@ -1,0 +1,134 @@
+{
+  "reference": "E:\\2026-12-06-15-06-24\\video-to-whitemodel\\projects\\legend1900\\01_reference\\reference.mp4",
+  "render": "E:\\2026-12-06-15-06-24\\video-to-whitemodel\\projects\\legend1900\\06_stylized\\stylized_v5.mp4",
+  "tolerance": {
+    "luma": [
+      0.7,
+      1.4
+    ],
+    "sharpness": [
+      0.5,
+      2.0
+    ],
+    "saturation": [
+      0.7,
+      1.4
+    ]
+  },
+  "segments": [
+    {
+      "segment": "0.0-2.2s",
+      "frames": [
+        1,
+        55
+      ],
+      "reference": {
+        "luma": 37.377,
+        "sharpness": 5.054,
+        "saturation": 121.46
+      },
+      "render": {
+        "luma": 36.294,
+        "sharpness": 5.795,
+        "saturation": 153.155
+      },
+      "ratios": {
+        "luma": 0.971,
+        "sharpness": 1.147,
+        "saturation": 1.261
+      },
+      "checks": {
+        "luma": true,
+        "sharpness": true,
+        "saturation": true
+      },
+      "pass": true
+    },
+    {
+      "segment": "2.2-4.2s",
+      "frames": [
+        56,
+        105
+      ],
+      "reference": {
+        "luma": 30.697,
+        "sharpness": 4.895,
+        "saturation": 99.01
+      },
+      "render": {
+        "luma": 24.619,
+        "sharpness": 4.341,
+        "saturation": 97.459
+      },
+      "ratios": {
+        "luma": 0.802,
+        "sharpness": 0.887,
+        "saturation": 0.984
+      },
+      "checks": {
+        "luma": true,
+        "sharpness": true,
+        "saturation": true
+      },
+      "pass": true
+    },
+    {
+      "segment": "4.2-7.6s",
+      "frames": [
+        106,
+        190
+      ],
+      "reference": {
+        "luma": 56.799,
+        "sharpness": 8.144,
+        "saturation": 109.741
+      },
+      "render": {
+        "luma": 40.112,
+        "sharpness": 6.202,
+        "saturation": 140.998
+      },
+      "ratios": {
+        "luma": 0.706,
+        "sharpness": 0.762,
+        "saturation": 1.285
+      },
+      "checks": {
+        "luma": true,
+        "sharpness": true,
+        "saturation": true
+      },
+      "pass": true
+    },
+    {
+      "segment": "7.6-9.2s",
+      "frames": [
+        191,
+        230
+      ],
+      "reference": {
+        "luma": 50.088,
+        "sharpness": 10.794,
+        "saturation": 107.472
+      },
+      "render": {
+        "luma": 59.333,
+        "sharpness": 9.345,
+        "saturation": 115.265
+      },
+      "ratios": {
+        "luma": 1.185,
+        "sharpness": 0.866,
+        "saturation": 1.073
+      },
+      "checks": {
+        "luma": true,
+        "sharpness": true,
+        "saturation": true
+      },
+      "pass": true
+    }
+  ],
+  "passed": true,
+  "note": "亮度/饱和度比要求 0.70-1.40；清晰度比要求 0.50-2.00。"
+}

@@ -1,0 +1,12 @@
+[PASS] G1 输入就绪: 参考视频已放入 01_reference
+[PASS] G2 分镜拆解完成: shot-plan.md 与关键帧同时存在
+[PASS] G3 白模工程完成: 存在可编辑 .blend
+[PASS] G4 白模渲染完整: PNG 230 帧 / 计划 230 帧
+[PASS] G5 视频编码完成: 存在 white_model.mp4
+[PASS] G6 验收记录齐全: 对比、验收、提示词三份文档已填写且无占位符
+[PASS] G7 场景几何解构完成: scene-geometry.json 含主道具类别与相对布局
+[PASS] G8 相机轨迹参数化完成: camera_estimate.json 含 roll 序列与硬切候选
+[PASS] G9 人物朝向与道具动作解构完成: character-action.json 含 ≥2 人 yaw 关键帧与瓶子动作关键帧
+[PASS] G10 画面级对齐达标: 四段亮度/清晰度/饱和度比均在容差内
+[FAIL] G11 构图语义达标: 缺少 composition.json，未做构图语义度量
+闸门报告: E:\2026-12-06-15-06-24\video-to-whitemodel\projects\legend1900\05_reports\gate-report.json

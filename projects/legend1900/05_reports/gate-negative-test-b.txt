@@ -1,0 +1,1 @@
+G12 B/white: pass=False frames=230/230 min_structure_corr=-0.2743 median=0.0515 th={'structure_corr': 0.85}

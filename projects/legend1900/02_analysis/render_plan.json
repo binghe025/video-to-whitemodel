@@ -1,0 +1,9 @@
+{
+  "source_fps": 25.0,
+  "render_fps": 25,
+  "duration": 9.2,
+  "start_frame": 1,
+  "end_frame": 230,
+  "total_frames": 230,
+  "resolution": "960x408"
+}

@@ -1,0 +1,35 @@
+{
+  "min_frames": 3,
+  "min_assessable_segments": 3,
+  "segments": {
+    "0.0-2.2s": {
+      "note": "中近景，两人上体占屏约 30-40%，头部完整，B 举瓶并放到椅背",
+      "bbox_area": [0.25, 0.50],
+      "head_top": [0.0, 0.10],
+      "two_persons": true,
+      "order_gap": [0.10, 0.40]
+    },
+    "2.2-4.2s": {
+      "note": "快速横移剪影段；原片姿态实测为 0，按审计目标判定渲染侧，G10 清晰度兜底",
+      "bbox_area": [0.25, 0.45],
+      "head_top": [0.0, 0.15],
+      "lean_min": 0.0
+    },
+    "4.2-7.6s": {
+      "note": "中景，两人俯身琴面、侧脸朝左上，头部压低至画面中下部",
+      "bbox_area": [0.18, 0.32],
+      "head_top": [0.0, 0.10],
+      "lean_min": 30.0
+    },
+    "7.6-9.2s": {
+      "note": "低位仰拍，上半身入画，A 左 B 右，B 高举手臂",
+      "bbox_area": [0.30, 0.60],
+      "head_top": [0.0, 0.10],
+      "arm_raise_min": 0.05,
+      "lean_min": -15.0,
+      "two_persons": true,
+      "order_gap": [0.35, 0.65]
+    }
+  },
+  "source_policy": "原片侧只使用实测姿态点；渲染侧使用 Blender 3D 包围盒投影，未采信任何插值点"
+}

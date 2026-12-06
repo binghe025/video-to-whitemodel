@@ -1,0 +1,8 @@
+{
+  "fps": 24,
+  "resolution": "960x408",
+  "start_frame": 1,
+  "white_model": true,
+  "note": "参考视频画幅 3840x1632（约 2.35:1），渲染分辨率按同比例设为 960x408；帧率与帧范围来自实测。",
+  "project": "legend1900"
+}

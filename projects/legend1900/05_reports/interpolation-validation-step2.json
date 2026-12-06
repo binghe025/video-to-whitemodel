@@ -1,0 +1,1903 @@
+{
+  "source_metrics": "projects\\legend1900\\02_analysis\\pose_metrics_step2.json",
+  "method": "屏蔽单个实测帧，用前后最近实测帧线性插值，与真实实测逐点比对（归一化坐标）",
+  "threshold_mean_error_norm": 0.03125,
+  "threshold_note": "960px 宽下约 30px；用于构图度量（占屏比、朝向、裁切）的容差",
+  "results": [
+    {
+      "engine": "mediapipe",
+      "validated_frames": 94,
+      "jump_frames_count": 69,
+      "jump_frame_ratio": 0.734,
+      "jump_frames": [
+        {
+          "frame": 3,
+          "max_step_norm": 0.21394
+        },
+        {
+          "frame": 9,
+          "max_step_norm": 0.40355
+        },
+        {
+          "frame": 11,
+          "max_step_norm": 0.21794
+        },
+        {
+          "frame": 13,
+          "max_step_norm": 0.20933
+        },
+        {
+          "frame": 17,
+          "max_step_norm": 0.20609
+        },
+        {
+          "frame": 18,
+          "max_step_norm": 0.33039
+        },
+        {
+          "frame": 19,
+          "max_step_norm": 0.66894
+        },
+        {
+          "frame": 23,
+          "max_step_norm": 0.45506
+        },
+        {
+          "frame": 25,
+          "max_step_norm": 0.15714
+        },
+        {
+          "frame": 35,
+          "max_step_norm": 0.36253
+        },
+        {
+          "frame": 37,
+          "max_step_norm": 0.19491
+        },
+        {
+          "frame": 41,
+          "max_step_norm": 1.14596
+        },
+        {
+          "frame": 43,
+          "max_step_norm": 1.57251
+        },
+        {
+          "frame": 47,
+          "max_step_norm": 0.63889
+        },
+        {
+          "frame": 51,
+          "max_step_norm": 0.1626
+        },
+        {
+          "frame": 53,
+          "max_step_norm": 0.9743
+        },
+        {
+          "frame": 61,
+          "max_step_norm": 0.26837
+        },
+        {
+          "frame": 63,
+          "max_step_norm": 0.41775
+        },
+        {
+          "frame": 65,
+          "max_step_norm": 0.25026
+        },
+        {
+          "frame": 67,
+          "max_step_norm": 0.40461
+        },
+        {
+          "frame": 79,
+          "max_step_norm": 0.57917
+        },
+        {
+          "frame": 81,
+          "max_step_norm": 0.34802
+        },
+        {
+          "frame": 83,
+          "max_step_norm": 0.32408
+        },
+        {
+          "frame": 85,
+          "max_step_norm": 0.31818
+        },
+        {
+          "frame": 87,
+          "max_step_norm": 0.31806
+        },
+        {
+          "frame": 89,
+          "max_step_norm": 0.38457
+        },
+        {
+          "frame": 91,
+          "max_step_norm": 0.36891
+        },
+        {
+          "frame": 111,
+          "max_step_norm": 0.68993
+        },
+        {
+          "frame": 115,
+          "max_step_norm": 0.23554
+        },
+        {
+          "frame": 117,
+          "max_step_norm": 0.27513
+        },
+        {
+          "frame": 119,
+          "max_step_norm": 0.19364
+        },
+        {
+          "frame": 125,
+          "max_step_norm": 0.26434
+        },
+        {
+          "frame": 127,
+          "max_step_norm": 0.27522
+        },
+        {
+          "frame": 129,
+          "max_step_norm": 0.18134
+        },
+        {
+          "frame": 133,
+          "max_step_norm": 0.19676
+        },
+        {
+          "frame": 141,
+          "max_step_norm": 0.16336
+        },
+        {
+          "frame": 145,
+          "max_step_norm": 0.19545
+        },
+        {
+          "frame": 147,
+          "max_step_norm": 0.24148
+        },
+        {
+          "frame": 150,
+          "max_step_norm": 0.19939
+        },
+        {
+          "frame": 151,
+          "max_step_norm": 0.61914
+        },
+        {
+          "frame": 153,
+          "max_step_norm": 0.40962
+        },
+        {
+          "frame": 155,
+          "max_step_norm": 0.25555
+        },
+        {
+          "frame": 157,
+          "max_step_norm": 0.24888
+        },
+        {
+          "frame": 161,
+          "max_step_norm": 0.17127
+        },
+        {
+          "frame": 167,
+          "max_step_norm": 0.25585
+        },
+        {
+          "frame": 169,
+          "max_step_norm": 0.19652
+        },
+        {
+          "frame": 173,
+          "max_step_norm": 0.21827
+        },
+        {
+          "frame": 177,
+          "max_step_norm": 0.16678
+        },
+        {
+          "frame": 183,
+          "max_step_norm": 0.17611
+        },
+        {
+          "frame": 185,
+          "max_step_norm": 0.36666
+        },
+        {
+          "frame": 190,
+          "max_step_norm": 0.16077
+        },
+        {
+          "frame": 191,
+          "max_step_norm": 0.50375
+        },
+        {
+          "frame": 193,
+          "max_step_norm": 0.27045
+        },
+        {
+          "frame": 195,
+          "max_step_norm": 0.17908
+        },
+        {
+          "frame": 197,
+          "max_step_norm": 0.493
+        },
+        {
+          "frame": 199,
+          "max_step_norm": 0.52711
+        },
+        {
+          "frame": 201,
+          "max_step_norm": 0.26325
+        },
+        {
+          "frame": 203,
+          "max_step_norm": 0.3274
+        },
+        {
+          "frame": 209,
+          "max_step_norm": 0.20183
+        },
+        {
+          "frame": 211,
+          "max_step_norm": 0.57867
+        },
+        {
+          "frame": 215,
+          "max_step_norm": 0.20193
+        },
+        {
+          "frame": 217,
+          "max_step_norm": 0.26615
+        },
+        {
+          "frame": 218,
+          "max_step_norm": 0.62312
+        },
+        {
+          "frame": 219,
+          "max_step_norm": 0.23623
+        },
+        {
+          "frame": 221,
+          "max_step_norm": 0.71809
+        },
+        {
+          "frame": 223,
+          "max_step_norm": 0.69547
+        },
+        {
+          "frame": 225,
+          "max_step_norm": 0.21762
+        },
+        {
+          "frame": 227,
+          "max_step_norm": 0.71183
+        },
+        {
+          "frame": 229,
+          "max_step_norm": 0.50827
+        }
+      ],
+      "points_compared": 1478,
+      "mean_error_norm": 0.11234,
+      "median_error_norm": 0.06728,
+      "p90_error_norm": 0.27132,
+      "max_error_norm": 1.35903,
+      "mean_error_px_960x408": 107.84,
+      "stable_frames": 25,
+      "stable_mean_error_norm": 0.0455,
+      "stable_mean_error_px_960x408": 43.68,
+      "per_frame": [
+        {
+          "frame": 3,
+          "mean_error_norm": 0.05011,
+          "max_error_norm": 0.1591,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 5,
+          "mean_error_norm": 0.04599,
+          "max_error_norm": 0.14771,
+          "points": 17,
+          "detection_jump": false
+        },
+        {
+          "frame": 9,
+          "mean_error_norm": 0.06297,
+          "max_error_norm": 0.27493,
+          "points": 15,
+          "detection_jump": true
+        },
+        {
+          "frame": 11,
+          "mean_error_norm": 0.05238,
+          "max_error_norm": 0.24874,
+          "points": 15,
+          "detection_jump": true
+        },
+        {
+          "frame": 13,
+          "mean_error_norm": 0.04429,
+          "max_error_norm": 0.10127,
+          "points": 13,
+          "detection_jump": true
+        },
+        {
+          "frame": 15,
+          "mean_error_norm": 0.08861,
+          "max_error_norm": 0.13178,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 17,
+          "mean_error_norm": 0.08581,
+          "max_error_norm": 0.23857,
+          "points": 15,
+          "detection_jump": true
+        },
+        {
+          "frame": 18,
+          "mean_error_norm": 0.21411,
+          "max_error_norm": 0.36421,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 19,
+          "mean_error_norm": 0.37004,
+          "max_error_norm": 0.62605,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 23,
+          "mean_error_norm": 0.12226,
+          "max_error_norm": 0.17628,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 25,
+          "mean_error_norm": 0.03251,
+          "max_error_norm": 0.12382,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 27,
+          "mean_error_norm": 0.03863,
+          "max_error_norm": 0.11419,
+          "points": 17,
+          "detection_jump": false
+        },
+        {
+          "frame": 29,
+          "mean_error_norm": 0.0518,
+          "max_error_norm": 0.10951,
+          "points": 13,
+          "detection_jump": false
+        },
+        {
+          "frame": 31,
+          "mean_error_norm": 0.05887,
+          "max_error_norm": 0.09493,
+          "points": 11,
+          "detection_jump": false
+        },
+        {
+          "frame": 33,
+          "mean_error_norm": 0.08041,
+          "max_error_norm": 0.12047,
+          "points": 11,
+          "detection_jump": false
+        },
+        {
+          "frame": 35,
+          "mean_error_norm": 0.08294,
+          "max_error_norm": 0.18433,
+          "points": 25,
+          "detection_jump": true
+        },
+        {
+          "frame": 37,
+          "mean_error_norm": 0.07656,
+          "max_error_norm": 0.14405,
+          "points": 14,
+          "detection_jump": true
+        },
+        {
+          "frame": 39,
+          "mean_error_norm": 0.06726,
+          "max_error_norm": 0.17733,
+          "points": 13,
+          "detection_jump": false
+        },
+        {
+          "frame": 41,
+          "mean_error_norm": 0.2448,
+          "max_error_norm": 1.35903,
+          "points": 14,
+          "detection_jump": true
+        },
+        {
+          "frame": 43,
+          "mean_error_norm": 0.34523,
+          "max_error_norm": 1.20265,
+          "points": 14,
+          "detection_jump": true
+        },
+        {
+          "frame": 47,
+          "mean_error_norm": 0.21619,
+          "max_error_norm": 0.32768,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 51,
+          "mean_error_norm": 0.58063,
+          "max_error_norm": 0.649,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 53,
+          "mean_error_norm": 0.69092,
+          "max_error_norm": 0.82125,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 61,
+          "mean_error_norm": 0.2205,
+          "max_error_norm": 0.35031,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 63,
+          "mean_error_norm": 0.13048,
+          "max_error_norm": 0.2804,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 65,
+          "mean_error_norm": 0.12861,
+          "max_error_norm": 0.26506,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 67,
+          "mean_error_norm": 0.19894,
+          "max_error_norm": 0.39602,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 79,
+          "mean_error_norm": 0.11484,
+          "max_error_norm": 0.36779,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 81,
+          "mean_error_norm": 0.0801,
+          "max_error_norm": 0.33603,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 83,
+          "mean_error_norm": 0.10055,
+          "max_error_norm": 0.28906,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 85,
+          "mean_error_norm": 0.15458,
+          "max_error_norm": 0.31288,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 87,
+          "mean_error_norm": 0.16611,
+          "max_error_norm": 0.35113,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 89,
+          "mean_error_norm": 0.13219,
+          "max_error_norm": 0.36402,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 91,
+          "mean_error_norm": 0.13006,
+          "max_error_norm": 0.36143,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 111,
+          "mean_error_norm": 0.11035,
+          "max_error_norm": 0.16688,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 115,
+          "mean_error_norm": 0.0971,
+          "max_error_norm": 0.23831,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 117,
+          "mean_error_norm": 0.10365,
+          "max_error_norm": 0.28565,
+          "points": 30,
+          "detection_jump": true
+        },
+        {
+          "frame": 119,
+          "mean_error_norm": 0.04718,
+          "max_error_norm": 0.09859,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 121,
+          "mean_error_norm": 0.02368,
+          "max_error_norm": 0.04997,
+          "points": 17,
+          "detection_jump": false
+        },
+        {
+          "frame": 123,
+          "mean_error_norm": 0.06331,
+          "max_error_norm": 0.1644,
+          "points": 17,
+          "detection_jump": false
+        },
+        {
+          "frame": 125,
+          "mean_error_norm": 0.08191,
+          "max_error_norm": 0.21012,
+          "points": 31,
+          "detection_jump": true
+        },
+        {
+          "frame": 127,
+          "mean_error_norm": 0.09806,
+          "max_error_norm": 0.18434,
+          "points": 31,
+          "detection_jump": true
+        },
+        {
+          "frame": 129,
+          "mean_error_norm": 0.06471,
+          "max_error_norm": 0.09898,
+          "points": 15,
+          "detection_jump": true
+        },
+        {
+          "frame": 131,
+          "mean_error_norm": 0.03668,
+          "max_error_norm": 0.11376,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 133,
+          "mean_error_norm": 0.03909,
+          "max_error_norm": 0.14735,
+          "points": 15,
+          "detection_jump": true
+        },
+        {
+          "frame": 135,
+          "mean_error_norm": 0.02076,
+          "max_error_norm": 0.0578,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 137,
+          "mean_error_norm": 0.02467,
+          "max_error_norm": 0.08541,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 139,
+          "mean_error_norm": 0.05269,
+          "max_error_norm": 0.13434,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 141,
+          "mean_error_norm": 0.05697,
+          "max_error_norm": 0.11814,
+          "points": 13,
+          "detection_jump": true
+        },
+        {
+          "frame": 143,
+          "mean_error_norm": 0.04956,
+          "max_error_norm": 0.09317,
+          "points": 13,
+          "detection_jump": false
+        },
+        {
+          "frame": 145,
+          "mean_error_norm": 0.11479,
+          "max_error_norm": 0.21704,
+          "points": 12,
+          "detection_jump": true
+        },
+        {
+          "frame": 147,
+          "mean_error_norm": 0.08982,
+          "max_error_norm": 0.22462,
+          "points": 12,
+          "detection_jump": true
+        },
+        {
+          "frame": 150,
+          "mean_error_norm": 0.16389,
+          "max_error_norm": 0.48287,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 151,
+          "mean_error_norm": 0.19062,
+          "max_error_norm": 0.54263,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 153,
+          "mean_error_norm": 0.04418,
+          "max_error_norm": 0.14042,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 155,
+          "mean_error_norm": 0.06267,
+          "max_error_norm": 0.11614,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 157,
+          "mean_error_norm": 0.05176,
+          "max_error_norm": 0.21154,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 159,
+          "mean_error_norm": 0.05377,
+          "max_error_norm": 0.13303,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 161,
+          "mean_error_norm": 0.03805,
+          "max_error_norm": 0.07715,
+          "points": 15,
+          "detection_jump": true
+        },
+        {
+          "frame": 163,
+          "mean_error_norm": 0.0399,
+          "max_error_norm": 0.09705,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 165,
+          "mean_error_norm": 0.05739,
+          "max_error_norm": 0.18536,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 167,
+          "mean_error_norm": 0.06068,
+          "max_error_norm": 0.12055,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 169,
+          "mean_error_norm": 0.10942,
+          "max_error_norm": 0.20356,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 173,
+          "mean_error_norm": 0.05613,
+          "max_error_norm": 0.11981,
+          "points": 13,
+          "detection_jump": true
+        },
+        {
+          "frame": 175,
+          "mean_error_norm": 0.04877,
+          "max_error_norm": 0.11641,
+          "points": 13,
+          "detection_jump": false
+        },
+        {
+          "frame": 177,
+          "mean_error_norm": 0.05673,
+          "max_error_norm": 0.1332,
+          "points": 13,
+          "detection_jump": true
+        },
+        {
+          "frame": 179,
+          "mean_error_norm": 0.03037,
+          "max_error_norm": 0.05558,
+          "points": 13,
+          "detection_jump": false
+        },
+        {
+          "frame": 181,
+          "mean_error_norm": 0.04647,
+          "max_error_norm": 0.1315,
+          "points": 13,
+          "detection_jump": false
+        },
+        {
+          "frame": 183,
+          "mean_error_norm": 0.08907,
+          "max_error_norm": 0.17394,
+          "points": 13,
+          "detection_jump": true
+        },
+        {
+          "frame": 185,
+          "mean_error_norm": 0.0692,
+          "max_error_norm": 0.18133,
+          "points": 15,
+          "detection_jump": true
+        },
+        {
+          "frame": 187,
+          "mean_error_norm": 0.02212,
+          "max_error_norm": 0.06943,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 189,
+          "mean_error_norm": 0.03082,
+          "max_error_norm": 0.11152,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 190,
+          "mean_error_norm": 0.1846,
+          "max_error_norm": 0.33,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 191,
+          "mean_error_norm": 0.22311,
+          "max_error_norm": 0.42211,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 193,
+          "mean_error_norm": 0.03724,
+          "max_error_norm": 0.07097,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 195,
+          "mean_error_norm": 0.14456,
+          "max_error_norm": 0.31794,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 197,
+          "mean_error_norm": 0.26958,
+          "max_error_norm": 0.51001,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 199,
+          "mean_error_norm": 0.14788,
+          "max_error_norm": 0.3201,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 201,
+          "mean_error_norm": 0.02478,
+          "max_error_norm": 0.07852,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 203,
+          "mean_error_norm": 0.03894,
+          "max_error_norm": 0.15745,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 205,
+          "mean_error_norm": 0.02843,
+          "max_error_norm": 0.07312,
+          "points": 11,
+          "detection_jump": false
+        },
+        {
+          "frame": 207,
+          "mean_error_norm": 0.03696,
+          "max_error_norm": 0.09611,
+          "points": 11,
+          "detection_jump": false
+        },
+        {
+          "frame": 209,
+          "mean_error_norm": 0.09789,
+          "max_error_norm": 0.38902,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 211,
+          "mean_error_norm": 0.07833,
+          "max_error_norm": 0.29638,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 213,
+          "mean_error_norm": 0.03966,
+          "max_error_norm": 0.08559,
+          "points": 11,
+          "detection_jump": false
+        },
+        {
+          "frame": 215,
+          "mean_error_norm": 0.08766,
+          "max_error_norm": 0.1789,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 217,
+          "mean_error_norm": 0.05666,
+          "max_error_norm": 0.09143,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 218,
+          "mean_error_norm": 0.13619,
+          "max_error_norm": 0.38641,
+          "points": 31,
+          "detection_jump": true
+        },
+        {
+          "frame": 219,
+          "mean_error_norm": 0.09829,
+          "max_error_norm": 0.23001,
+          "points": 33,
+          "detection_jump": true
+        },
+        {
+          "frame": 221,
+          "mean_error_norm": 0.22619,
+          "max_error_norm": 0.35363,
+          "points": 31,
+          "detection_jump": true
+        },
+        {
+          "frame": 223,
+          "mean_error_norm": 0.20027,
+          "max_error_norm": 0.38794,
+          "points": 23,
+          "detection_jump": true
+        },
+        {
+          "frame": 225,
+          "mean_error_norm": 0.08775,
+          "max_error_norm": 0.33362,
+          "points": 12,
+          "detection_jump": true
+        },
+        {
+          "frame": 227,
+          "mean_error_norm": 0.16304,
+          "max_error_norm": 0.60962,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 229,
+          "mean_error_norm": 0.10493,
+          "max_error_norm": 0.46565,
+          "points": 14,
+          "detection_jump": true
+        }
+      ]
+    },
+    {
+      "engine": "yolo",
+      "validated_frames": 109,
+      "jump_frames_count": 39,
+      "jump_frame_ratio": 0.3578,
+      "jump_frames": [
+        {
+          "frame": 7,
+          "max_step_norm": 0.24327
+        },
+        {
+          "frame": 9,
+          "max_step_norm": 0.29165
+        },
+        {
+          "frame": 25,
+          "max_step_norm": 0.93145
+        },
+        {
+          "frame": 27,
+          "max_step_norm": 0.3407
+        },
+        {
+          "frame": 31,
+          "max_step_norm": 0.28352
+        },
+        {
+          "frame": 33,
+          "max_step_norm": 0.5508
+        },
+        {
+          "frame": 37,
+          "max_step_norm": 0.40146
+        },
+        {
+          "frame": 39,
+          "max_step_norm": 0.22804
+        },
+        {
+          "frame": 41,
+          "max_step_norm": 0.4274
+        },
+        {
+          "frame": 43,
+          "max_step_norm": 0.69516
+        },
+        {
+          "frame": 45,
+          "max_step_norm": 0.82623
+        },
+        {
+          "frame": 49,
+          "max_step_norm": 1.10281
+        },
+        {
+          "frame": 51,
+          "max_step_norm": 0.38385
+        },
+        {
+          "frame": 57,
+          "max_step_norm": 0.83214
+        },
+        {
+          "frame": 59,
+          "max_step_norm": 0.71196
+        },
+        {
+          "frame": 63,
+          "max_step_norm": 0.2311
+        },
+        {
+          "frame": 65,
+          "max_step_norm": 0.17683
+        },
+        {
+          "frame": 71,
+          "max_step_norm": 0.74129
+        },
+        {
+          "frame": 73,
+          "max_step_norm": 0.82308
+        },
+        {
+          "frame": 75,
+          "max_step_norm": 0.29413
+        },
+        {
+          "frame": 85,
+          "max_step_norm": 0.17379
+        },
+        {
+          "frame": 111,
+          "max_step_norm": 0.42382
+        },
+        {
+          "frame": 113,
+          "max_step_norm": 0.34485
+        },
+        {
+          "frame": 139,
+          "max_step_norm": 0.35543
+        },
+        {
+          "frame": 149,
+          "max_step_norm": 0.27121
+        },
+        {
+          "frame": 155,
+          "max_step_norm": 0.26532
+        },
+        {
+          "frame": 157,
+          "max_step_norm": 0.25144
+        },
+        {
+          "frame": 191,
+          "max_step_norm": 0.72995
+        },
+        {
+          "frame": 193,
+          "max_step_norm": 0.21338
+        },
+        {
+          "frame": 195,
+          "max_step_norm": 0.64443
+        },
+        {
+          "frame": 197,
+          "max_step_norm": 0.24343
+        },
+        {
+          "frame": 199,
+          "max_step_norm": 0.23154
+        },
+        {
+          "frame": 205,
+          "max_step_norm": 0.33383
+        },
+        {
+          "frame": 207,
+          "max_step_norm": 0.155
+        },
+        {
+          "frame": 211,
+          "max_step_norm": 0.15086
+        },
+        {
+          "frame": 215,
+          "max_step_norm": 0.26543
+        },
+        {
+          "frame": 221,
+          "max_step_norm": 0.64956
+        },
+        {
+          "frame": 223,
+          "max_step_norm": 0.81156
+        },
+        {
+          "frame": 229,
+          "max_step_norm": 0.17246
+        }
+      ],
+      "points_compared": 1928,
+      "mean_error_norm": 0.05576,
+      "median_error_norm": 0.01434,
+      "p90_error_norm": 0.15298,
+      "max_error_norm": 0.87685,
+      "mean_error_px_960x408": 53.53,
+      "stable_frames": 70,
+      "stable_mean_error_norm": 0.02952,
+      "stable_mean_error_px_960x408": 28.34,
+      "per_frame": [
+        {
+          "frame": 3,
+          "mean_error_norm": 0.01041,
+          "max_error_norm": 0.067,
+          "points": 27,
+          "detection_jump": false
+        },
+        {
+          "frame": 5,
+          "mean_error_norm": 0.06142,
+          "max_error_norm": 0.13834,
+          "points": 26,
+          "detection_jump": false
+        },
+        {
+          "frame": 7,
+          "mean_error_norm": 0.11672,
+          "max_error_norm": 0.26741,
+          "points": 12,
+          "detection_jump": true
+        },
+        {
+          "frame": 9,
+          "mean_error_norm": 0.07903,
+          "max_error_norm": 0.2226,
+          "points": 8,
+          "detection_jump": true
+        },
+        {
+          "frame": 11,
+          "mean_error_norm": 0.00632,
+          "max_error_norm": 0.0077,
+          "points": 6,
+          "detection_jump": false
+        },
+        {
+          "frame": 25,
+          "mean_error_norm": 0.44113,
+          "max_error_norm": 0.60255,
+          "points": 5,
+          "detection_jump": true
+        },
+        {
+          "frame": 27,
+          "mean_error_norm": 0.03517,
+          "max_error_norm": 0.15282,
+          "points": 12,
+          "detection_jump": true
+        },
+        {
+          "frame": 29,
+          "mean_error_norm": 0.04996,
+          "max_error_norm": 0.16477,
+          "points": 12,
+          "detection_jump": false
+        },
+        {
+          "frame": 31,
+          "mean_error_norm": 0.08398,
+          "max_error_norm": 0.25485,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 33,
+          "mean_error_norm": 0.14632,
+          "max_error_norm": 0.57706,
+          "points": 21,
+          "detection_jump": true
+        },
+        {
+          "frame": 35,
+          "mean_error_norm": 0.08309,
+          "max_error_norm": 0.22874,
+          "points": 21,
+          "detection_jump": false
+        },
+        {
+          "frame": 37,
+          "mean_error_norm": 0.14175,
+          "max_error_norm": 0.20655,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 39,
+          "mean_error_norm": 0.1414,
+          "max_error_norm": 0.22038,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 41,
+          "mean_error_norm": 0.23106,
+          "max_error_norm": 0.44258,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 43,
+          "mean_error_norm": 0.23801,
+          "max_error_norm": 0.79167,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 45,
+          "mean_error_norm": 0.09346,
+          "max_error_norm": 0.87685,
+          "points": 14,
+          "detection_jump": true
+        },
+        {
+          "frame": 49,
+          "mean_error_norm": 0.19322,
+          "max_error_norm": 0.36019,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 51,
+          "mean_error_norm": 0.11645,
+          "max_error_norm": 0.19697,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 53,
+          "mean_error_norm": 0.15784,
+          "max_error_norm": 0.25985,
+          "points": 7,
+          "detection_jump": false
+        },
+        {
+          "frame": 57,
+          "mean_error_norm": 0.59197,
+          "max_error_norm": 0.74645,
+          "points": 4,
+          "detection_jump": true
+        },
+        {
+          "frame": 59,
+          "mean_error_norm": 0.39893,
+          "max_error_norm": 0.48695,
+          "points": 4,
+          "detection_jump": true
+        },
+        {
+          "frame": 63,
+          "mean_error_norm": 0.12446,
+          "max_error_norm": 0.17421,
+          "points": 19,
+          "detection_jump": true
+        },
+        {
+          "frame": 65,
+          "mean_error_norm": 0.16297,
+          "max_error_norm": 0.43518,
+          "points": 14,
+          "detection_jump": true
+        },
+        {
+          "frame": 67,
+          "mean_error_norm": 0.01313,
+          "max_error_norm": 0.02798,
+          "points": 9,
+          "detection_jump": false
+        },
+        {
+          "frame": 69,
+          "mean_error_norm": 0.33305,
+          "max_error_norm": 0.38479,
+          "points": 6,
+          "detection_jump": false
+        },
+        {
+          "frame": 71,
+          "mean_error_norm": 0.7211,
+          "max_error_norm": 0.77895,
+          "points": 5,
+          "detection_jump": true
+        },
+        {
+          "frame": 73,
+          "mean_error_norm": 0.40953,
+          "max_error_norm": 0.48215,
+          "points": 13,
+          "detection_jump": true
+        },
+        {
+          "frame": 75,
+          "mean_error_norm": 0.04056,
+          "max_error_norm": 0.15849,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 77,
+          "mean_error_norm": 0.0186,
+          "max_error_norm": 0.05211,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 79,
+          "mean_error_norm": 0.01914,
+          "max_error_norm": 0.05972,
+          "points": 15,
+          "detection_jump": false
+        },
+        {
+          "frame": 81,
+          "mean_error_norm": 0.01594,
+          "max_error_norm": 0.04699,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 83,
+          "mean_error_norm": 0.03091,
+          "max_error_norm": 0.09201,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 85,
+          "mean_error_norm": 0.03461,
+          "max_error_norm": 0.09808,
+          "points": 16,
+          "detection_jump": true
+        },
+        {
+          "frame": 87,
+          "mean_error_norm": 0.01352,
+          "max_error_norm": 0.03851,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 89,
+          "mean_error_norm": 0.00979,
+          "max_error_norm": 0.0388,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 91,
+          "mean_error_norm": 0.0153,
+          "max_error_norm": 0.04622,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 93,
+          "mean_error_norm": 0.02245,
+          "max_error_norm": 0.07333,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 95,
+          "mean_error_norm": 0.00993,
+          "max_error_norm": 0.03029,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 97,
+          "mean_error_norm": 0.01448,
+          "max_error_norm": 0.05575,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 99,
+          "mean_error_norm": 0.01555,
+          "max_error_norm": 0.06562,
+          "points": 14,
+          "detection_jump": false
+        },
+        {
+          "frame": 101,
+          "mean_error_norm": 0.01925,
+          "max_error_norm": 0.09612,
+          "points": 14,
+          "detection_jump": false
+        },
+        {
+          "frame": 103,
+          "mean_error_norm": 0.01167,
+          "max_error_norm": 0.05164,
+          "points": 14,
+          "detection_jump": false
+        },
+        {
+          "frame": 105,
+          "mean_error_norm": 0.01776,
+          "max_error_norm": 0.02918,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 107,
+          "mean_error_norm": 0.02179,
+          "max_error_norm": 0.04727,
+          "points": 16,
+          "detection_jump": false
+        },
+        {
+          "frame": 109,
+          "mean_error_norm": 0.01095,
+          "max_error_norm": 0.04673,
+          "points": 17,
+          "detection_jump": false
+        },
+        {
+          "frame": 110,
+          "mean_error_norm": 0.16239,
+          "max_error_norm": 0.21405,
+          "points": 13,
+          "detection_jump": false
+        },
+        {
+          "frame": 111,
+          "mean_error_norm": 0.22419,
+          "max_error_norm": 0.34057,
+          "points": 13,
+          "detection_jump": true
+        },
+        {
+          "frame": 113,
+          "mean_error_norm": 0.08978,
+          "max_error_norm": 0.17378,
+          "points": 25,
+          "detection_jump": true
+        },
+        {
+          "frame": 115,
+          "mean_error_norm": 0.01168,
+          "max_error_norm": 0.0511,
+          "points": 25,
+          "detection_jump": false
+        },
+        {
+          "frame": 117,
+          "mean_error_norm": 0.01263,
+          "max_error_norm": 0.05,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 119,
+          "mean_error_norm": 0.01047,
+          "max_error_norm": 0.03935,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 121,
+          "mean_error_norm": 0.01,
+          "max_error_norm": 0.03432,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 123,
+          "mean_error_norm": 0.01045,
+          "max_error_norm": 0.03082,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 125,
+          "mean_error_norm": 0.00814,
+          "max_error_norm": 0.0229,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 127,
+          "mean_error_norm": 0.00986,
+          "max_error_norm": 0.03471,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 129,
+          "mean_error_norm": 0.0093,
+          "max_error_norm": 0.02729,
+          "points": 23,
+          "detection_jump": false
+        },
+        {
+          "frame": 131,
+          "mean_error_norm": 0.00662,
+          "max_error_norm": 0.02165,
+          "points": 23,
+          "detection_jump": false
+        },
+        {
+          "frame": 133,
+          "mean_error_norm": 0.00698,
+          "max_error_norm": 0.02898,
+          "points": 23,
+          "detection_jump": false
+        },
+        {
+          "frame": 135,
+          "mean_error_norm": 0.00655,
+          "max_error_norm": 0.01776,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 137,
+          "mean_error_norm": 0.0888,
+          "max_error_norm": 0.18127,
+          "points": 23,
+          "detection_jump": false
+        },
+        {
+          "frame": 139,
+          "mean_error_norm": 0.08897,
+          "max_error_norm": 0.18272,
+          "points": 23,
+          "detection_jump": true
+        },
+        {
+          "frame": 141,
+          "mean_error_norm": 0.00829,
+          "max_error_norm": 0.0218,
+          "points": 25,
+          "detection_jump": false
+        },
+        {
+          "frame": 143,
+          "mean_error_norm": 0.01046,
+          "max_error_norm": 0.03151,
+          "points": 22,
+          "detection_jump": false
+        },
+        {
+          "frame": 145,
+          "mean_error_norm": 0.01701,
+          "max_error_norm": 0.06046,
+          "points": 21,
+          "detection_jump": false
+        },
+        {
+          "frame": 147,
+          "mean_error_norm": 0.07368,
+          "max_error_norm": 0.12946,
+          "points": 17,
+          "detection_jump": false
+        },
+        {
+          "frame": 149,
+          "mean_error_norm": 0.05043,
+          "max_error_norm": 0.09464,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 150,
+          "mean_error_norm": 0.01189,
+          "max_error_norm": 0.08648,
+          "points": 22,
+          "detection_jump": false
+        },
+        {
+          "frame": 151,
+          "mean_error_norm": 0.00418,
+          "max_error_norm": 0.01333,
+          "points": 22,
+          "detection_jump": false
+        },
+        {
+          "frame": 153,
+          "mean_error_norm": 0.07317,
+          "max_error_norm": 0.13459,
+          "points": 19,
+          "detection_jump": false
+        },
+        {
+          "frame": 155,
+          "mean_error_norm": 0.1438,
+          "max_error_norm": 0.25838,
+          "points": 19,
+          "detection_jump": true
+        },
+        {
+          "frame": 157,
+          "mean_error_norm": 0.0721,
+          "max_error_norm": 0.13083,
+          "points": 19,
+          "detection_jump": true
+        },
+        {
+          "frame": 159,
+          "mean_error_norm": 0.00975,
+          "max_error_norm": 0.0248,
+          "points": 22,
+          "detection_jump": false
+        },
+        {
+          "frame": 161,
+          "mean_error_norm": 0.00598,
+          "max_error_norm": 0.01761,
+          "points": 22,
+          "detection_jump": false
+        },
+        {
+          "frame": 163,
+          "mean_error_norm": 0.00648,
+          "max_error_norm": 0.01803,
+          "points": 22,
+          "detection_jump": false
+        },
+        {
+          "frame": 165,
+          "mean_error_norm": 0.00916,
+          "max_error_norm": 0.03782,
+          "points": 22,
+          "detection_jump": false
+        },
+        {
+          "frame": 167,
+          "mean_error_norm": 0.00937,
+          "max_error_norm": 0.04132,
+          "points": 22,
+          "detection_jump": false
+        },
+        {
+          "frame": 169,
+          "mean_error_norm": 0.00799,
+          "max_error_norm": 0.02597,
+          "points": 25,
+          "detection_jump": false
+        },
+        {
+          "frame": 171,
+          "mean_error_norm": 0.00586,
+          "max_error_norm": 0.02792,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 173,
+          "mean_error_norm": 0.01078,
+          "max_error_norm": 0.0402,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 175,
+          "mean_error_norm": 0.00893,
+          "max_error_norm": 0.04795,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 177,
+          "mean_error_norm": 0.00575,
+          "max_error_norm": 0.04103,
+          "points": 26,
+          "detection_jump": false
+        },
+        {
+          "frame": 179,
+          "mean_error_norm": 0.00931,
+          "max_error_norm": 0.05492,
+          "points": 26,
+          "detection_jump": false
+        },
+        {
+          "frame": 181,
+          "mean_error_norm": 0.00889,
+          "max_error_norm": 0.06075,
+          "points": 26,
+          "detection_jump": false
+        },
+        {
+          "frame": 183,
+          "mean_error_norm": 0.00668,
+          "max_error_norm": 0.02398,
+          "points": 23,
+          "detection_jump": false
+        },
+        {
+          "frame": 185,
+          "mean_error_norm": 0.00852,
+          "max_error_norm": 0.02402,
+          "points": 23,
+          "detection_jump": false
+        },
+        {
+          "frame": 187,
+          "mean_error_norm": 0.00917,
+          "max_error_norm": 0.02553,
+          "points": 23,
+          "detection_jump": false
+        },
+        {
+          "frame": 189,
+          "mean_error_norm": 0.0059,
+          "max_error_norm": 0.0305,
+          "points": 24,
+          "detection_jump": false
+        },
+        {
+          "frame": 190,
+          "mean_error_norm": 0.14915,
+          "max_error_norm": 0.36357,
+          "points": 23,
+          "detection_jump": false
+        },
+        {
+          "frame": 191,
+          "mean_error_norm": 0.19986,
+          "max_error_norm": 0.48129,
+          "points": 23,
+          "detection_jump": true
+        },
+        {
+          "frame": 193,
+          "mean_error_norm": 0.0549,
+          "max_error_norm": 0.31269,
+          "points": 22,
+          "detection_jump": true
+        },
+        {
+          "frame": 195,
+          "mean_error_norm": 0.06395,
+          "max_error_norm": 0.36606,
+          "points": 20,
+          "detection_jump": true
+        },
+        {
+          "frame": 197,
+          "mean_error_norm": 0.04413,
+          "max_error_norm": 0.22299,
+          "points": 20,
+          "detection_jump": true
+        },
+        {
+          "frame": 199,
+          "mean_error_norm": 0.03137,
+          "max_error_norm": 0.1529,
+          "points": 20,
+          "detection_jump": true
+        },
+        {
+          "frame": 201,
+          "mean_error_norm": 0.02191,
+          "max_error_norm": 0.06867,
+          "points": 21,
+          "detection_jump": false
+        },
+        {
+          "frame": 203,
+          "mean_error_norm": 0.04529,
+          "max_error_norm": 0.14436,
+          "points": 17,
+          "detection_jump": false
+        },
+        {
+          "frame": 205,
+          "mean_error_norm": 0.05715,
+          "max_error_norm": 0.15511,
+          "points": 17,
+          "detection_jump": true
+        },
+        {
+          "frame": 207,
+          "mean_error_norm": 0.02124,
+          "max_error_norm": 0.07783,
+          "points": 12,
+          "detection_jump": true
+        },
+        {
+          "frame": 209,
+          "mean_error_norm": 0.02282,
+          "max_error_norm": 0.08945,
+          "points": 12,
+          "detection_jump": false
+        },
+        {
+          "frame": 211,
+          "mean_error_norm": 0.02903,
+          "max_error_norm": 0.11212,
+          "points": 12,
+          "detection_jump": true
+        },
+        {
+          "frame": 213,
+          "mean_error_norm": 0.03223,
+          "max_error_norm": 0.15975,
+          "points": 12,
+          "detection_jump": false
+        },
+        {
+          "frame": 215,
+          "mean_error_norm": 0.02873,
+          "max_error_norm": 0.13196,
+          "points": 12,
+          "detection_jump": true
+        },
+        {
+          "frame": 217,
+          "mean_error_norm": 0.02562,
+          "max_error_norm": 0.08885,
+          "points": 12,
+          "detection_jump": false
+        },
+        {
+          "frame": 218,
+          "mean_error_norm": 0.02038,
+          "max_error_norm": 0.09021,
+          "points": 12,
+          "detection_jump": false
+        },
+        {
+          "frame": 219,
+          "mean_error_norm": 0.04568,
+          "max_error_norm": 0.27356,
+          "points": 12,
+          "detection_jump": false
+        },
+        {
+          "frame": 221,
+          "mean_error_norm": 0.26489,
+          "max_error_norm": 0.4172,
+          "points": 11,
+          "detection_jump": true
+        },
+        {
+          "frame": 223,
+          "mean_error_norm": 0.24182,
+          "max_error_norm": 0.42546,
+          "points": 19,
+          "detection_jump": true
+        },
+        {
+          "frame": 225,
+          "mean_error_norm": 0.01752,
+          "max_error_norm": 0.05407,
+          "points": 18,
+          "detection_jump": false
+        },
+        {
+          "frame": 227,
+          "mean_error_norm": 0.02269,
+          "max_error_norm": 0.08491,
+          "points": 17,
+          "detection_jump": false
+        },
+        {
+          "frame": 229,
+          "mean_error_norm": 0.02956,
+          "max_error_norm": 0.17354,
+          "points": 18,
+          "detection_jump": true
+        }
+      ]
+    }
+  ],
+  "verdict": {
+    "mediapipe": "FAIL",
+    "yolo": "FAIL"
+  }
+}

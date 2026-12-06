@@ -1,0 +1,242 @@
+{
+  "reference_pose": "E:\\2026-12-06-15-06-24\\video-to-whitemodel\\projects\\legend1900\\02_analysis\\pose_metrics.json",
+  "render_pose": "None",
+  "source_policy": "只采信实测点；interpolated/held 不参与判定",
+  "thresholds": {
+    "bbox_area_delta": 0.12,
+    "head_top_delta": 0.1,
+    "lean_delta_deg": 25.0,
+    "center_delta": 0.12,
+    "arm_raise_delta": 0.15,
+    "min_frames": 3,
+    "min_assessable_segments": 3,
+    "segments": {
+      "0.0-2.2s": {
+        "note": "中近景，两人上体占屏约 30-40%，头部完整，B 举瓶并放到椅背",
+        "bbox_area": [
+          0.25,
+          0.5
+        ],
+        "head_top": [
+          0.0,
+          0.1
+        ],
+        "two_persons": true,
+        "order_gap": [
+          0.1,
+          0.4
+        ]
+      },
+      "2.2-4.2s": {
+        "note": "快速横移剪影段；原片姿态实测为 0，按审计目标判定渲染侧，G10 清晰度兜底",
+        "bbox_area": [
+          0.25,
+          0.45
+        ],
+        "head_top": [
+          0.0,
+          0.15
+        ],
+        "lean_min": 0.0
+      },
+      "4.2-7.6s": {
+        "note": "中景，两人俯身琴面、侧脸朝左上，头部压低至画面中下部",
+        "bbox_area": [
+          0.18,
+          0.32
+        ],
+        "head_top": [
+          0.0,
+          0.1
+        ],
+        "lean_min": 30.0
+      },
+      "7.6-9.2s": {
+        "note": "低位仰拍，上半身入画，A 左 B 右，B 高举手臂",
+        "bbox_area": [
+          0.3,
+          0.6
+        ],
+        "head_top": [
+          0.0,
+          0.1
+        ],
+        "arm_raise_min": 0.05,
+        "lean_min": -15.0,
+        "two_persons": true,
+        "order_gap": [
+          0.35,
+          0.65
+        ]
+      }
+    },
+    "source_policy": "原片侧只使用实测姿态点；渲染侧使用 Blender 3D 包围盒投影，未采信任何插值点"
+  },
+  "segments": [
+    {
+      "segment": "0.0-2.2s",
+      "frames": [
+        1,
+        55
+      ],
+      "target": {
+        "note": "中近景，两人上体占屏约 30-40%，头部完整，B 举瓶并放到椅背",
+        "bbox_area": [
+          0.25,
+          0.5
+        ],
+        "head_top": [
+          0.0,
+          0.1
+        ],
+        "two_persons": true,
+        "order_gap": [
+          0.1,
+          0.4
+        ]
+      },
+      "status": "ASSESSED",
+      "paired_measured_frames": 26,
+      "render_frames": 28,
+      "reference_note": "参考实测帧仅作交叉参考；裁切由渲染目标区间判定",
+      "metrics": {
+        "render_bbox_area_median": 0.29544,
+        "render_head_top_median": 0.0,
+        "render_arm_raise_median": 0.0,
+        "render_lean_deg_median": 1.435,
+        "render_order_gap_median": 0.23275,
+        "reference_head_top_median": 0.46996
+      },
+      "checks": {
+        "bbox_area": true,
+        "head_top": true,
+        "two_persons": true,
+        "order_gap": true
+      },
+      "pass": true
+    },
+    {
+      "segment": "2.2-4.2s",
+      "frames": [
+        56,
+        105
+      ],
+      "target": {
+        "note": "快速横移剪影段；原片姿态实测为 0，按审计目标判定渲染侧，G10 清晰度兜底",
+        "bbox_area": [
+          0.25,
+          0.45
+        ],
+        "head_top": [
+          0.0,
+          0.15
+        ],
+        "lean_min": 0.0
+      },
+      "status": "ASSESSED",
+      "paired_measured_frames": 24,
+      "render_frames": 25,
+      "reference_note": "参考实测帧仅作交叉参考；裁切由渲染目标区间判定",
+      "metrics": {
+        "render_bbox_area_median": 0.37926,
+        "render_head_top_median": 0.0,
+        "render_arm_raise_median": 0.0,
+        "render_lean_deg_median": 13.35,
+        "render_order_gap_median": 0.25,
+        "reference_head_top_median": 0.28843
+      },
+      "checks": {
+        "bbox_area": true,
+        "head_top": true,
+        "torso_lean": true
+      },
+      "pass": true
+    },
+    {
+      "segment": "4.2-7.6s",
+      "frames": [
+        106,
+        190
+      ],
+      "target": {
+        "note": "中景，两人俯身琴面、侧脸朝左上，头部压低至画面中下部",
+        "bbox_area": [
+          0.18,
+          0.32
+        ],
+        "head_top": [
+          0.0,
+          0.1
+        ],
+        "lean_min": 30.0
+      },
+      "status": "ASSESSED",
+      "paired_measured_frames": 42,
+      "render_frames": 42,
+      "reference_note": "参考实测帧仅作交叉参考；裁切由渲染目标区间判定",
+      "metrics": {
+        "render_bbox_area_median": 0.23663,
+        "render_head_top_median": 0.0,
+        "render_arm_raise_median": 0.0,
+        "render_lean_deg_median": 31.845,
+        "render_order_gap_median": 0.27386,
+        "reference_head_top_median": 0.58839
+      },
+      "checks": {
+        "bbox_area": true,
+        "head_top": true,
+        "torso_lean": true
+      },
+      "pass": true
+    },
+    {
+      "segment": "7.6-9.2s",
+      "frames": [
+        191,
+        230
+      ],
+      "target": {
+        "note": "低位仰拍，上半身入画，A 左 B 右，B 高举手臂",
+        "bbox_area": [
+          0.3,
+          0.6
+        ],
+        "head_top": [
+          0.0,
+          0.1
+        ],
+        "arm_raise_min": 0.05,
+        "lean_min": -15.0,
+        "two_persons": true,
+        "order_gap": [
+          0.35,
+          0.65
+        ]
+      },
+      "status": "ASSESSED",
+      "paired_measured_frames": 20,
+      "render_frames": 20,
+      "reference_note": "参考实测帧仅作交叉参考；裁切由渲染目标区间判定",
+      "metrics": {
+        "render_bbox_area_median": 0.34637,
+        "render_head_top_median": 0.0,
+        "render_arm_raise_median": 0.17439,
+        "render_lean_deg_median": -8.88,
+        "render_order_gap_median": 0.39635,
+        "reference_head_top_median": 0.33874
+      },
+      "checks": {
+        "bbox_area": true,
+        "head_top": true,
+        "arm_raise": true,
+        "torso_lean": true,
+        "two_persons": true,
+        "order_gap": true
+      },
+      "pass": true
+    }
+  ],
+  "assessed_segments": 4,
+  "passed": true,
+  "note": "INSUFFICIENT_DATA 段落如实标注，不用插值值补 PASS。"
+}

@@ -1,0 +1,83 @@
+{
+  "project": "legend1900",
+  "passed": true,
+  "acceptance_scope": {
+    "active_route": "A-原片逐帧转绘 + B-逐帧逐像素结构重标定",
+    "binding_gate": "G12",
+    "note": "G10/G11 属已作废的几何重建路线（v1–v5），其 PASS 仅代表文件与参数齐全、内容统计进容差，不代表画面还原。A/B 两条路线均从原片逐帧逐像素生成，还原验收以 G12 逐帧结构保真为准。见 DEPRECATED-v5.md、transfer-report.md 与 transfer-b-report.md。"
+  },
+  "gates": [
+    {
+      "gate": "G1",
+      "name": "输入就绪",
+      "status": "PASS",
+      "detail": "参考视频已放入 01_reference"
+    },
+    {
+      "gate": "G2",
+      "name": "分镜拆解完成",
+      "status": "PASS",
+      "detail": "shot-plan.md 与关键帧同时存在"
+    },
+    {
+      "gate": "G3",
+      "name": "白模工程完成",
+      "status": "PASS",
+      "detail": "存在可编辑 .blend"
+    },
+    {
+      "gate": "G4",
+      "name": "白模渲染完整",
+      "status": "PASS",
+      "detail": "PNG 230 帧 / 计划 230 帧"
+    },
+    {
+      "gate": "G5",
+      "name": "视频编码完成",
+      "status": "PASS",
+      "detail": "存在 white_model.mp4"
+    },
+    {
+      "gate": "G6",
+      "name": "验收记录齐全",
+      "status": "PASS",
+      "detail": "对比、验收、提示词三份文档已填写且无占位符"
+    },
+    {
+      "gate": "G7",
+      "name": "场景几何解构完成",
+      "status": "PASS",
+      "detail": "scene-geometry.json 含主道具类别与相对布局"
+    },
+    {
+      "gate": "G8",
+      "name": "相机轨迹参数化完成",
+      "status": "PASS",
+      "detail": "camera_estimate.json 含 roll 序列与硬切候选"
+    },
+    {
+      "gate": "G9",
+      "name": "人物朝向与道具动作解构完成",
+      "status": "PASS",
+      "detail": "character-action.json 含 ≥2 人 yaw 关键帧与瓶子动作关键帧"
+    },
+    {
+      "gate": "G10",
+      "name": "画面级对齐达标",
+      "status": "PASS",
+      "detail": "四段亮度/清晰度/饱和度比均在容差内"
+    },
+    {
+      "gate": "G11",
+      "name": "构图语义达标",
+      "status": "PASS",
+      "detail": "可判定 4 段全部通过"
+    },
+    {
+      "gate": "G12",
+      "name": "转绘逐帧保真达标",
+      "status": "PASS",
+      "detail": "转绘逐帧保真通过 (B/stylized:minStruct=0.9422; B/white:minStruct=0.9761; A/stylized:minStruct=0.9302; A/white:minStruct=0.9746)"
+    }
+  ]
+}

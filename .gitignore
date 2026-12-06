@@ -1,0 +1,31 @@
+# 大体积媒体与渲染产物不入库
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.exr
+*.tif
+*.tiff
+*.gif
+*.blend
+*.blend1
+
+# 逐帧序列与临时试转目录
+**/*_frames/
+**/keyframes/
+**/ref_for_transfer/
+**/transfer_test_*/
+**/08_structure_b_test/
+
+# 体积较大的姿态中间数据
+**/pose_metrics*.json
+**/pose_ordered.json
+**/pose_render_v4_metrics.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
