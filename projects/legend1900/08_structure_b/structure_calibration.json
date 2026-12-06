@@ -1,0 +1,2314 @@
+{
+  "route": "B",
+  "name": "逐帧逐像素结构重标定",
+  "method": "每帧从原片逐像素估计局部法线/边缘/roll，用结构图重新标定明暗体积；不改构图、机位、人物位置、表情和手部动作",
+  "source": "projects/legend1900/01_reference/reference.mp4",
+  "fps": 25.0,
+  "total_frames": 230,
+  "width": 960,
+  "height": 408,
+  "start": 1,
+  "end": 230,
+  "frames": [
+    {
+      "frame": 1,
+      "time": 0.0,
+      "roll_deg": 0.0,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.01186,
+      "gradient_energy": 0.06492,
+      "blur_score": 21.53
+    },
+    {
+      "frame": 2,
+      "time": 0.04,
+      "roll_deg": -0.7,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.01183,
+      "gradient_energy": 0.06492,
+      "blur_score": 21.53
+    },
+    {
+      "frame": 3,
+      "time": 0.08,
+      "roll_deg": 0.0,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01173,
+      "gradient_energy": 0.0645,
+      "blur_score": 20.71
+    },
+    {
+      "frame": 4,
+      "time": 0.12,
+      "roll_deg": -3.58,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.01137,
+      "gradient_energy": 0.0645,
+      "blur_score": 23.44
+    },
+    {
+      "frame": 5,
+      "time": 0.16,
+      "roll_deg": 0.0,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01092,
+      "gradient_energy": 0.06459,
+      "blur_score": 24.19
+    },
+    {
+      "frame": 6,
+      "time": 0.2,
+      "roll_deg": -1.47,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01138,
+      "gradient_energy": 0.06545,
+      "blur_score": 25.67
+    },
+    {
+      "frame": 7,
+      "time": 0.24,
+      "roll_deg": 0.68,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.01097,
+      "gradient_energy": 0.06427,
+      "blur_score": 22.46
+    },
+    {
+      "frame": 8,
+      "time": 0.28,
+      "roll_deg": -2.66,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.01064,
+      "gradient_energy": 0.06344,
+      "blur_score": 21.78
+    },
+    {
+      "frame": 9,
+      "time": 0.32,
+      "roll_deg": -1.79,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00999,
+      "gradient_energy": 0.06278,
+      "blur_score": 22.01
+    },
+    {
+      "frame": 10,
+      "time": 0.36,
+      "roll_deg": -3.58,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00972,
+      "gradient_energy": 0.06228,
+      "blur_score": 20.83
+    },
+    {
+      "frame": 11,
+      "time": 0.4,
+      "roll_deg": 0.0,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.00933,
+      "gradient_energy": 0.06251,
+      "blur_score": 21.3
+    },
+    {
+      "frame": 12,
+      "time": 0.44,
+      "roll_deg": -2.6,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.00973,
+      "gradient_energy": 0.06368,
+      "blur_score": 22.05
+    },
+    {
+      "frame": 13,
+      "time": 0.48,
+      "roll_deg": 0.0,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00939,
+      "gradient_energy": 0.06398,
+      "blur_score": 15.28
+    },
+    {
+      "frame": 14,
+      "time": 0.52,
+      "roll_deg": -6.52,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00919,
+      "gradient_energy": 0.06412,
+      "blur_score": 13.74
+    },
+    {
+      "frame": 15,
+      "time": 0.56,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00883,
+      "gradient_energy": 0.06476,
+      "blur_score": 12.34
+    },
+    {
+      "frame": 16,
+      "time": 0.6,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00778,
+      "gradient_energy": 0.06432,
+      "blur_score": 9.91
+    },
+    {
+      "frame": 17,
+      "time": 0.64,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00787,
+      "gradient_energy": 0.06531,
+      "blur_score": 8.1
+    },
+    {
+      "frame": 18,
+      "time": 0.68,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00801,
+      "gradient_energy": 0.06513,
+      "blur_score": 7.53
+    },
+    {
+      "frame": 19,
+      "time": 0.72,
+      "roll_deg": -1.41,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.0077,
+      "gradient_energy": 0.06504,
+      "blur_score": 8.06
+    },
+    {
+      "frame": 20,
+      "time": 0.76,
+      "roll_deg": -6.98,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.00888,
+      "gradient_energy": 0.06625,
+      "blur_score": 9.14
+    },
+    {
+      "frame": 21,
+      "time": 0.8,
+      "roll_deg": -6.84,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.0095,
+      "gradient_energy": 0.06621,
+      "blur_score": 10.97
+    },
+    {
+      "frame": 22,
+      "time": 0.84,
+      "roll_deg": -12.31,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00975,
+      "gradient_energy": 0.06771,
+      "blur_score": 14.34
+    },
+    {
+      "frame": 23,
+      "time": 0.88,
+      "roll_deg": -6.71,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.0088,
+      "gradient_energy": 0.06735,
+      "blur_score": 13.23
+    },
+    {
+      "frame": 24,
+      "time": 0.92,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00849,
+      "gradient_energy": 0.06548,
+      "blur_score": 12.91
+    },
+    {
+      "frame": 25,
+      "time": 0.96,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00857,
+      "gradient_energy": 0.06548,
+      "blur_score": 10.92
+    },
+    {
+      "frame": 26,
+      "time": 1.0,
+      "roll_deg": -7.13,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00798,
+      "gradient_energy": 0.06559,
+      "blur_score": 9.18
+    },
+    {
+      "frame": 27,
+      "time": 1.04,
+      "roll_deg": -7.77,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00796,
+      "gradient_energy": 0.06557,
+      "blur_score": 9.19
+    },
+    {
+      "frame": 28,
+      "time": 1.08,
+      "roll_deg": -3.09,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00756,
+      "gradient_energy": 0.06566,
+      "blur_score": 8.02
+    },
+    {
+      "frame": 29,
+      "time": 1.12,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00775,
+      "gradient_energy": 0.06536,
+      "blur_score": 8.37
+    },
+    {
+      "frame": 30,
+      "time": 1.16,
+      "roll_deg": -7.82,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.0073,
+      "gradient_energy": 0.06525,
+      "blur_score": 7.92
+    },
+    {
+      "frame": 31,
+      "time": 1.2,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00706,
+      "gradient_energy": 0.06285,
+      "blur_score": 6.86
+    },
+    {
+      "frame": 32,
+      "time": 1.24,
+      "roll_deg": -4.9,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.00673,
+      "gradient_energy": 0.06316,
+      "blur_score": 6.73
+    },
+    {
+      "frame": 33,
+      "time": 1.28,
+      "roll_deg": -1.33,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00657,
+      "gradient_energy": 0.06394,
+      "blur_score": 6.51
+    },
+    {
+      "frame": 34,
+      "time": 1.32,
+      "roll_deg": -12.09,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.00739,
+      "gradient_energy": 0.06614,
+      "blur_score": 10.93
+    },
+    {
+      "frame": 35,
+      "time": 1.36,
+      "roll_deg": -9.06,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00775,
+      "gradient_energy": 0.06748,
+      "blur_score": 13.21
+    },
+    {
+      "frame": 36,
+      "time": 1.4,
+      "roll_deg": 19.09,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00751,
+      "gradient_energy": 0.06925,
+      "blur_score": 11.7
+    },
+    {
+      "frame": 37,
+      "time": 1.44,
+      "roll_deg": 12.93,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00866,
+      "gradient_energy": 0.07199,
+      "blur_score": 10.84
+    },
+    {
+      "frame": 38,
+      "time": 1.48,
+      "roll_deg": 8.88,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00793,
+      "gradient_energy": 0.07206,
+      "blur_score": 10.76
+    },
+    {
+      "frame": 39,
+      "time": 1.52,
+      "roll_deg": 15.26,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00735,
+      "gradient_energy": 0.06986,
+      "blur_score": 14.09
+    },
+    {
+      "frame": 40,
+      "time": 1.56,
+      "roll_deg": -8.62,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00728,
+      "gradient_energy": 0.06884,
+      "blur_score": 12.75
+    },
+    {
+      "frame": 41,
+      "time": 1.6,
+      "roll_deg": -8.75,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00691,
+      "gradient_energy": 0.06738,
+      "blur_score": 11.92
+    },
+    {
+      "frame": 42,
+      "time": 1.64,
+      "roll_deg": 3.37,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.0072,
+      "gradient_energy": 0.06986,
+      "blur_score": 16.77
+    },
+    {
+      "frame": 43,
+      "time": 1.68,
+      "roll_deg": -9.95,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00802,
+      "gradient_energy": 0.07421,
+      "blur_score": 13.61
+    },
+    {
+      "frame": 44,
+      "time": 1.72,
+      "roll_deg": -9.69,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00845,
+      "gradient_energy": 0.07526,
+      "blur_score": 14.41
+    },
+    {
+      "frame": 45,
+      "time": 1.76,
+      "roll_deg": -10.05,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00755,
+      "gradient_energy": 0.07436,
+      "blur_score": 13.87
+    },
+    {
+      "frame": 46,
+      "time": 1.8,
+      "roll_deg": -10.05,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00861,
+      "gradient_energy": 0.07397,
+      "blur_score": 11.3
+    },
+    {
+      "frame": 47,
+      "time": 1.84,
+      "roll_deg": -8.71,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01019,
+      "gradient_energy": 0.0765,
+      "blur_score": 11.15
+    },
+    {
+      "frame": 48,
+      "time": 1.88,
+      "roll_deg": -8.63,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00849,
+      "gradient_energy": 0.07497,
+      "blur_score": 11.97
+    },
+    {
+      "frame": 49,
+      "time": 1.92,
+      "roll_deg": -8.8,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00813,
+      "gradient_energy": 0.07271,
+      "blur_score": 11.64
+    },
+    {
+      "frame": 50,
+      "time": 1.96,
+      "roll_deg": -7.7,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00693,
+      "gradient_energy": 0.06898,
+      "blur_score": 6.8
+    },
+    {
+      "frame": 51,
+      "time": 2.0,
+      "roll_deg": -8.53,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00653,
+      "gradient_energy": 0.06595,
+      "blur_score": 5.62
+    },
+    {
+      "frame": 52,
+      "time": 2.04,
+      "roll_deg": -7.39,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00651,
+      "gradient_energy": 0.06596,
+      "blur_score": 5.58
+    },
+    {
+      "frame": 53,
+      "time": 2.08,
+      "roll_deg": -7.71,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00717,
+      "gradient_energy": 0.0666,
+      "blur_score": 9.73
+    },
+    {
+      "frame": 54,
+      "time": 2.12,
+      "roll_deg": -7.85,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00779,
+      "gradient_energy": 0.06551,
+      "blur_score": 13.92
+    },
+    {
+      "frame": 55,
+      "time": 2.16,
+      "roll_deg": -8.13,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00773,
+      "gradient_energy": 0.06495,
+      "blur_score": 14.77
+    },
+    {
+      "frame": 56,
+      "time": 2.2,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00774,
+      "gradient_energy": 0.06354,
+      "blur_score": 18.13
+    },
+    {
+      "frame": 57,
+      "time": 2.24,
+      "roll_deg": -7.51,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00776,
+      "gradient_energy": 0.06371,
+      "blur_score": 23.92
+    },
+    {
+      "frame": 58,
+      "time": 2.28,
+      "roll_deg": -7.03,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00838,
+      "gradient_energy": 0.06515,
+      "blur_score": 26.37
+    },
+    {
+      "frame": 59,
+      "time": 2.32,
+      "roll_deg": -6.65,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00884,
+      "gradient_energy": 0.06435,
+      "blur_score": 23.63
+    },
+    {
+      "frame": 60,
+      "time": 2.36,
+      "roll_deg": -7.5,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00797,
+      "gradient_energy": 0.06418,
+      "blur_score": 22.0
+    },
+    {
+      "frame": 61,
+      "time": 2.4,
+      "roll_deg": -7.7,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00816,
+      "gradient_energy": 0.06061,
+      "blur_score": 20.76
+    },
+    {
+      "frame": 62,
+      "time": 2.44,
+      "roll_deg": -6.48,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.0077,
+      "gradient_energy": 0.05721,
+      "blur_score": 19.17
+    },
+    {
+      "frame": 63,
+      "time": 2.48,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00892,
+      "gradient_energy": 0.05706,
+      "blur_score": 25.72
+    },
+    {
+      "frame": 64,
+      "time": 2.52,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00897,
+      "gradient_energy": 0.0546,
+      "blur_score": 23.76
+    },
+    {
+      "frame": 65,
+      "time": 2.56,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00953,
+      "gradient_energy": 0.05468,
+      "blur_score": 29.06
+    },
+    {
+      "frame": 66,
+      "time": 2.6,
+      "roll_deg": -6.71,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00955,
+      "gradient_energy": 0.05528,
+      "blur_score": 39.49
+    },
+    {
+      "frame": 67,
+      "time": 2.64,
+      "roll_deg": -7.52,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.0115,
+      "gradient_energy": 0.05724,
+      "blur_score": 52.96
+    },
+    {
+      "frame": 68,
+      "time": 2.68,
+      "roll_deg": -6.84,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01149,
+      "gradient_energy": 0.05889,
+      "blur_score": 59.25
+    },
+    {
+      "frame": 69,
+      "time": 2.72,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.01109,
+      "gradient_energy": 0.05818,
+      "blur_score": 54.94
+    },
+    {
+      "frame": 70,
+      "time": 2.76,
+      "roll_deg": -7.24,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01068,
+      "gradient_energy": 0.05718,
+      "blur_score": 57.31
+    },
+    {
+      "frame": 71,
+      "time": 2.8,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00999,
+      "gradient_energy": 0.05606,
+      "blur_score": 55.23
+    },
+    {
+      "frame": 72,
+      "time": 2.84,
+      "roll_deg": -6.71,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00961,
+      "gradient_energy": 0.05704,
+      "blur_score": 47.04
+    },
+    {
+      "frame": 73,
+      "time": 2.88,
+      "roll_deg": -7.13,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01054,
+      "gradient_energy": 0.05927,
+      "blur_score": 50.02
+    },
+    {
+      "frame": 74,
+      "time": 2.92,
+      "roll_deg": -5.86,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01098,
+      "gradient_energy": 0.06242,
+      "blur_score": 56.64
+    },
+    {
+      "frame": 75,
+      "time": 2.96,
+      "roll_deg": -6.34,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01056,
+      "gradient_energy": 0.06175,
+      "blur_score": 52.17
+    },
+    {
+      "frame": 76,
+      "time": 3.0,
+      "roll_deg": -6.79,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01,
+      "gradient_energy": 0.06228,
+      "blur_score": 49.69
+    },
+    {
+      "frame": 77,
+      "time": 3.04,
+      "roll_deg": -7.06,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00996,
+      "gradient_energy": 0.06229,
+      "blur_score": 49.68
+    },
+    {
+      "frame": 78,
+      "time": 3.08,
+      "roll_deg": -5.31,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00939,
+      "gradient_energy": 0.05977,
+      "blur_score": 48.49
+    },
+    {
+      "frame": 79,
+      "time": 3.12,
+      "roll_deg": -3.9,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00954,
+      "gradient_energy": 0.05875,
+      "blur_score": 47.05
+    },
+    {
+      "frame": 80,
+      "time": 3.16,
+      "roll_deg": -3.58,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00876,
+      "gradient_energy": 0.05745,
+      "blur_score": 42.7
+    },
+    {
+      "frame": 81,
+      "time": 3.2,
+      "roll_deg": -4.18,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00873,
+      "gradient_energy": 0.05726,
+      "blur_score": 40.39
+    },
+    {
+      "frame": 82,
+      "time": 3.24,
+      "roll_deg": -5.29,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00962,
+      "gradient_energy": 0.05762,
+      "blur_score": 36.77
+    },
+    {
+      "frame": 83,
+      "time": 3.28,
+      "roll_deg": -4.9,
+      "roll_lines": 13,
+      "roll_confidence": "medium",
+      "edge_density": 0.01124,
+      "gradient_energy": 0.0609,
+      "blur_score": 41.61
+    },
+    {
+      "frame": 84,
+      "time": 3.32,
+      "roll_deg": -3.27,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01185,
+      "gradient_energy": 0.06311,
+      "blur_score": 43.56
+    },
+    {
+      "frame": 85,
+      "time": 3.36,
+      "roll_deg": -4.6,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01252,
+      "gradient_energy": 0.06489,
+      "blur_score": 48.5
+    },
+    {
+      "frame": 86,
+      "time": 3.4,
+      "roll_deg": -4.67,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.01311,
+      "gradient_energy": 0.0666,
+      "blur_score": 52.5
+    },
+    {
+      "frame": 87,
+      "time": 3.44,
+      "roll_deg": -4.94,
+      "roll_lines": 9,
+      "roll_confidence": "medium",
+      "edge_density": 0.01443,
+      "gradient_energy": 0.06833,
+      "blur_score": 61.11
+    },
+    {
+      "frame": 88,
+      "time": 3.48,
+      "roll_deg": -1.74,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.01355,
+      "gradient_energy": 0.06866,
+      "blur_score": 52.08
+    },
+    {
+      "frame": 89,
+      "time": 3.52,
+      "roll_deg": -4.32,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.01411,
+      "gradient_energy": 0.06937,
+      "blur_score": 50.27
+    },
+    {
+      "frame": 90,
+      "time": 3.56,
+      "roll_deg": -3.01,
+      "roll_lines": 10,
+      "roll_confidence": "medium",
+      "edge_density": 0.01365,
+      "gradient_energy": 0.07176,
+      "blur_score": 57.21
+    },
+    {
+      "frame": 91,
+      "time": 3.6,
+      "roll_deg": -0.92,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01429,
+      "gradient_energy": 0.07594,
+      "blur_score": 59.14
+    },
+    {
+      "frame": 92,
+      "time": 3.64,
+      "roll_deg": -1.57,
+      "roll_lines": 13,
+      "roll_confidence": "medium",
+      "edge_density": 0.01559,
+      "gradient_energy": 0.07791,
+      "blur_score": 60.38
+    },
+    {
+      "frame": 93,
+      "time": 3.68,
+      "roll_deg": -0.61,
+      "roll_lines": 14,
+      "roll_confidence": "medium",
+      "edge_density": 0.0157,
+      "gradient_energy": 0.07911,
+      "blur_score": 58.71
+    },
+    {
+      "frame": 94,
+      "time": 3.72,
+      "roll_deg": -2.14,
+      "roll_lines": 10,
+      "roll_confidence": "medium",
+      "edge_density": 0.01606,
+      "gradient_energy": 0.0811,
+      "blur_score": 61.26
+    },
+    {
+      "frame": 95,
+      "time": 3.76,
+      "roll_deg": -1.36,
+      "roll_lines": 9,
+      "roll_confidence": "medium",
+      "edge_density": 0.01713,
+      "gradient_energy": 0.08385,
+      "blur_score": 61.43
+    },
+    {
+      "frame": 96,
+      "time": 3.8,
+      "roll_deg": 0.0,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01757,
+      "gradient_energy": 0.08458,
+      "blur_score": 69.19
+    },
+    {
+      "frame": 97,
+      "time": 3.84,
+      "roll_deg": -3.9,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01718,
+      "gradient_energy": 0.08586,
+      "blur_score": 73.78
+    },
+    {
+      "frame": 98,
+      "time": 3.88,
+      "roll_deg": 0.0,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.01765,
+      "gradient_energy": 0.08693,
+      "blur_score": 69.67
+    },
+    {
+      "frame": 99,
+      "time": 3.92,
+      "roll_deg": -2.08,
+      "roll_lines": 12,
+      "roll_confidence": "medium",
+      "edge_density": 0.01785,
+      "gradient_energy": 0.08705,
+      "blur_score": 63.71
+    },
+    {
+      "frame": 100,
+      "time": 3.96,
+      "roll_deg": -4.09,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01773,
+      "gradient_energy": 0.0886,
+      "blur_score": 68.19
+    },
+    {
+      "frame": 101,
+      "time": 4.0,
+      "roll_deg": 0.0,
+      "roll_lines": 10,
+      "roll_confidence": "medium",
+      "edge_density": 0.01857,
+      "gradient_energy": 0.08873,
+      "blur_score": 69.11
+    },
+    {
+      "frame": 102,
+      "time": 4.04,
+      "roll_deg": 0.0,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01858,
+      "gradient_energy": 0.08872,
+      "blur_score": 69.2
+    },
+    {
+      "frame": 103,
+      "time": 4.08,
+      "roll_deg": 0.0,
+      "roll_lines": 9,
+      "roll_confidence": "medium",
+      "edge_density": 0.01918,
+      "gradient_energy": 0.09112,
+      "blur_score": 77.26
+    },
+    {
+      "frame": 104,
+      "time": 4.12,
+      "roll_deg": 0.0,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01942,
+      "gradient_energy": 0.09146,
+      "blur_score": 81.11
+    },
+    {
+      "frame": 105,
+      "time": 4.16,
+      "roll_deg": -0.68,
+      "roll_lines": 11,
+      "roll_confidence": "medium",
+      "edge_density": 0.01958,
+      "gradient_energy": 0.09076,
+      "blur_score": 79.81
+    },
+    {
+      "frame": 106,
+      "time": 4.2,
+      "roll_deg": -1.68,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.02011,
+      "gradient_energy": 0.09081,
+      "blur_score": 83.05
+    },
+    {
+      "frame": 107,
+      "time": 4.24,
+      "roll_deg": 0.0,
+      "roll_lines": 9,
+      "roll_confidence": "medium",
+      "edge_density": 0.01913,
+      "gradient_energy": 0.08966,
+      "blur_score": 81.48
+    },
+    {
+      "frame": 108,
+      "time": 4.28,
+      "roll_deg": -1.77,
+      "roll_lines": 13,
+      "roll_confidence": "medium",
+      "edge_density": 0.0186,
+      "gradient_energy": 0.08965,
+      "blur_score": 79.14
+    },
+    {
+      "frame": 109,
+      "time": 4.32,
+      "roll_deg": -1.36,
+      "roll_lines": 10,
+      "roll_confidence": "medium",
+      "edge_density": 0.01845,
+      "gradient_energy": 0.09047,
+      "blur_score": 74.58
+    },
+    {
+      "frame": 110,
+      "time": 4.36,
+      "roll_deg": -1.59,
+      "roll_lines": 12,
+      "roll_confidence": "medium",
+      "edge_density": 0.01975,
+      "gradient_energy": 0.09162,
+      "blur_score": 74.9
+    },
+    {
+      "frame": 111,
+      "time": 4.4,
+      "roll_deg": -6.97,
+      "roll_lines": 11,
+      "roll_confidence": "medium",
+      "edge_density": 0.0094,
+      "gradient_energy": 0.0666,
+      "blur_score": 22.8
+    },
+    {
+      "frame": 112,
+      "time": 4.44,
+      "roll_deg": -6.77,
+      "roll_lines": 11,
+      "roll_confidence": "medium",
+      "edge_density": 0.00939,
+      "gradient_energy": 0.06688,
+      "blur_score": 26.53
+    },
+    {
+      "frame": 113,
+      "time": 4.48,
+      "roll_deg": -6.91,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00863,
+      "gradient_energy": 0.06616,
+      "blur_score": 23.34
+    },
+    {
+      "frame": 114,
+      "time": 4.52,
+      "roll_deg": -5.95,
+      "roll_lines": 9,
+      "roll_confidence": "medium",
+      "edge_density": 0.00807,
+      "gradient_energy": 0.0647,
+      "blur_score": 23.07
+    },
+    {
+      "frame": 115,
+      "time": 4.56,
+      "roll_deg": -5.55,
+      "roll_lines": 12,
+      "roll_confidence": "medium",
+      "edge_density": 0.00921,
+      "gradient_energy": 0.07703,
+      "blur_score": 20.92
+    },
+    {
+      "frame": 116,
+      "time": 4.6,
+      "roll_deg": -5.47,
+      "roll_lines": 13,
+      "roll_confidence": "medium",
+      "edge_density": 0.00943,
+      "gradient_energy": 0.08084,
+      "blur_score": 18.86
+    },
+    {
+      "frame": 117,
+      "time": 4.64,
+      "roll_deg": -5.86,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00869,
+      "gradient_energy": 0.06592,
+      "blur_score": 22.84
+    },
+    {
+      "frame": 118,
+      "time": 4.68,
+      "roll_deg": -5.86,
+      "roll_lines": 9,
+      "roll_confidence": "medium",
+      "edge_density": 0.00771,
+      "gradient_energy": 0.07884,
+      "blur_score": 18.9
+    },
+    {
+      "frame": 119,
+      "time": 4.72,
+      "roll_deg": -5.91,
+      "roll_lines": 9,
+      "roll_confidence": "medium",
+      "edge_density": 0.00779,
+      "gradient_energy": 0.078,
+      "blur_score": 19.85
+    },
+    {
+      "frame": 120,
+      "time": 4.76,
+      "roll_deg": -5.19,
+      "roll_lines": 13,
+      "roll_confidence": "medium",
+      "edge_density": 0.00748,
+      "gradient_energy": 0.07693,
+      "blur_score": 19.59
+    },
+    {
+      "frame": 121,
+      "time": 4.8,
+      "roll_deg": -5.36,
+      "roll_lines": 11,
+      "roll_confidence": "medium",
+      "edge_density": 0.00772,
+      "gradient_energy": 0.06825,
+      "blur_score": 28.05
+    },
+    {
+      "frame": 122,
+      "time": 4.84,
+      "roll_deg": -4.61,
+      "roll_lines": 10,
+      "roll_confidence": "medium",
+      "edge_density": 0.00697,
+      "gradient_energy": 0.07339,
+      "blur_score": 20.97
+    },
+    {
+      "frame": 123,
+      "time": 4.88,
+      "roll_deg": -5.04,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.0075,
+      "gradient_energy": 0.07537,
+      "blur_score": 24.97
+    },
+    {
+      "frame": 124,
+      "time": 4.92,
+      "roll_deg": -4.76,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00735,
+      "gradient_energy": 0.0745,
+      "blur_score": 27.73
+    },
+    {
+      "frame": 125,
+      "time": 4.96,
+      "roll_deg": -4.4,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00882,
+      "gradient_energy": 0.07183,
+      "blur_score": 37.36
+    },
+    {
+      "frame": 126,
+      "time": 5.0,
+      "roll_deg": -4.09,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00874,
+      "gradient_energy": 0.07212,
+      "blur_score": 39.12
+    },
+    {
+      "frame": 127,
+      "time": 5.04,
+      "roll_deg": -4.4,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00869,
+      "gradient_energy": 0.07214,
+      "blur_score": 39.15
+    },
+    {
+      "frame": 128,
+      "time": 5.08,
+      "roll_deg": -4.24,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00858,
+      "gradient_energy": 0.07386,
+      "blur_score": 30.23
+    },
+    {
+      "frame": 129,
+      "time": 5.12,
+      "roll_deg": -1.79,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00746,
+      "gradient_energy": 0.07398,
+      "blur_score": 26.56
+    },
+    {
+      "frame": 130,
+      "time": 5.16,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00726,
+      "gradient_energy": 0.07166,
+      "blur_score": 33.6
+    },
+    {
+      "frame": 131,
+      "time": 5.2,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00732,
+      "gradient_energy": 0.06916,
+      "blur_score": 37.98
+    },
+    {
+      "frame": 132,
+      "time": 5.24,
+      "roll_deg": -1.43,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00671,
+      "gradient_energy": 0.07231,
+      "blur_score": 34.49
+    },
+    {
+      "frame": 133,
+      "time": 5.28,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00705,
+      "gradient_energy": 0.07044,
+      "blur_score": 35.84
+    },
+    {
+      "frame": 134,
+      "time": 5.32,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00714,
+      "gradient_energy": 0.06978,
+      "blur_score": 31.32
+    },
+    {
+      "frame": 135,
+      "time": 5.36,
+      "roll_deg": -1.79,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00766,
+      "gradient_energy": 0.06896,
+      "blur_score": 37.54
+    },
+    {
+      "frame": 136,
+      "time": 5.4,
+      "roll_deg": -1.01,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.00765,
+      "gradient_energy": 0.06728,
+      "blur_score": 41.33
+    },
+    {
+      "frame": 137,
+      "time": 5.44,
+      "roll_deg": 0.0,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00739,
+      "gradient_energy": 0.06304,
+      "blur_score": 44.84
+    },
+    {
+      "frame": 138,
+      "time": 5.48,
+      "roll_deg": 0.0,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00803,
+      "gradient_energy": 0.0695,
+      "blur_score": 35.21
+    },
+    {
+      "frame": 139,
+      "time": 5.52,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00821,
+      "gradient_energy": 0.06479,
+      "blur_score": 46.57
+    },
+    {
+      "frame": 140,
+      "time": 5.56,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00818,
+      "gradient_energy": 0.06622,
+      "blur_score": 42.47
+    },
+    {
+      "frame": 141,
+      "time": 5.6,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00809,
+      "gradient_energy": 0.0639,
+      "blur_score": 41.75
+    },
+    {
+      "frame": 142,
+      "time": 5.64,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00789,
+      "gradient_energy": 0.06518,
+      "blur_score": 40.18
+    },
+    {
+      "frame": 143,
+      "time": 5.68,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00862,
+      "gradient_energy": 0.06517,
+      "blur_score": 38.87
+    },
+    {
+      "frame": 144,
+      "time": 5.72,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00907,
+      "gradient_energy": 0.0661,
+      "blur_score": 38.67
+    },
+    {
+      "frame": 145,
+      "time": 5.76,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00796,
+      "gradient_energy": 0.06597,
+      "blur_score": 30.62
+    },
+    {
+      "frame": 146,
+      "time": 5.8,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00804,
+      "gradient_energy": 0.06423,
+      "blur_score": 28.44
+    },
+    {
+      "frame": 147,
+      "time": 5.84,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00867,
+      "gradient_energy": 0.06721,
+      "blur_score": 27.03
+    },
+    {
+      "frame": 148,
+      "time": 5.88,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00941,
+      "gradient_energy": 0.06787,
+      "blur_score": 39.52
+    },
+    {
+      "frame": 149,
+      "time": 5.92,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00938,
+      "gradient_energy": 0.06741,
+      "blur_score": 31.79
+    },
+    {
+      "frame": 150,
+      "time": 5.96,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00749,
+      "gradient_energy": 0.05095,
+      "blur_score": 22.96
+    },
+    {
+      "frame": 151,
+      "time": 6.0,
+      "roll_deg": 1.68,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00841,
+      "gradient_energy": 0.05835,
+      "blur_score": 24.7
+    },
+    {
+      "frame": 152,
+      "time": 6.04,
+      "roll_deg": -7.94,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.0084,
+      "gradient_energy": 0.05835,
+      "blur_score": 24.67
+    },
+    {
+      "frame": 153,
+      "time": 6.08,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00895,
+      "gradient_energy": 0.07057,
+      "blur_score": 34.55
+    },
+    {
+      "frame": 154,
+      "time": 6.12,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.009,
+      "gradient_energy": 0.07144,
+      "blur_score": 38.53
+    },
+    {
+      "frame": 155,
+      "time": 6.16,
+      "roll_deg": null,
+      "roll_lines": 0,
+      "roll_confidence": "low",
+      "edge_density": 0.00947,
+      "gradient_energy": 0.07325,
+      "blur_score": 38.75
+    },
+    {
+      "frame": 156,
+      "time": 6.2,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.0103,
+      "gradient_energy": 0.07507,
+      "blur_score": 37.25
+    },
+    {
+      "frame": 157,
+      "time": 6.24,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.01023,
+      "gradient_energy": 0.07309,
+      "blur_score": 39.07
+    },
+    {
+      "frame": 158,
+      "time": 6.28,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00988,
+      "gradient_energy": 0.07768,
+      "blur_score": 38.22
+    },
+    {
+      "frame": 159,
+      "time": 6.32,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.01021,
+      "gradient_energy": 0.07893,
+      "blur_score": 37.18
+    },
+    {
+      "frame": 160,
+      "time": 6.36,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00941,
+      "gradient_energy": 0.0782,
+      "blur_score": 39.68
+    },
+    {
+      "frame": 161,
+      "time": 6.4,
+      "roll_deg": 0.0,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01051,
+      "gradient_energy": 0.08056,
+      "blur_score": 37.73
+    },
+    {
+      "frame": 162,
+      "time": 6.44,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.01027,
+      "gradient_energy": 0.07889,
+      "blur_score": 36.73
+    },
+    {
+      "frame": 163,
+      "time": 6.48,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.01008,
+      "gradient_energy": 0.07867,
+      "blur_score": 40.42
+    },
+    {
+      "frame": 164,
+      "time": 6.52,
+      "roll_deg": 5.71,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00945,
+      "gradient_energy": 0.07732,
+      "blur_score": 34.22
+    },
+    {
+      "frame": 165,
+      "time": 6.56,
+      "roll_deg": 0.0,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.00912,
+      "gradient_energy": 0.07367,
+      "blur_score": 36.89
+    },
+    {
+      "frame": 166,
+      "time": 6.6,
+      "roll_deg": 0.0,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00991,
+      "gradient_energy": 0.07386,
+      "blur_score": 34.85
+    },
+    {
+      "frame": 167,
+      "time": 6.64,
+      "roll_deg": 1.79,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.0096,
+      "gradient_energy": 0.06173,
+      "blur_score": 33.94
+    },
+    {
+      "frame": 168,
+      "time": 6.68,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.00959,
+      "gradient_energy": 0.06239,
+      "blur_score": 33.56
+    },
+    {
+      "frame": 169,
+      "time": 6.72,
+      "roll_deg": 1.64,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00941,
+      "gradient_energy": 0.06348,
+      "blur_score": 33.65
+    },
+    {
+      "frame": 170,
+      "time": 6.76,
+      "roll_deg": 0.0,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00999,
+      "gradient_energy": 0.06547,
+      "blur_score": 38.1
+    },
+    {
+      "frame": 171,
+      "time": 6.8,
+      "roll_deg": 0.0,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.00971,
+      "gradient_energy": 0.06517,
+      "blur_score": 34.95
+    },
+    {
+      "frame": 172,
+      "time": 6.84,
+      "roll_deg": 0.0,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00964,
+      "gradient_energy": 0.06575,
+      "blur_score": 36.06
+    },
+    {
+      "frame": 173,
+      "time": 6.88,
+      "roll_deg": 1.74,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.01002,
+      "gradient_energy": 0.06652,
+      "blur_score": 38.79
+    },
+    {
+      "frame": 174,
+      "time": 6.92,
+      "roll_deg": 1.25,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.0101,
+      "gradient_energy": 0.06677,
+      "blur_score": 38.11
+    },
+    {
+      "frame": 175,
+      "time": 6.96,
+      "roll_deg": 0.0,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01025,
+      "gradient_energy": 0.06659,
+      "blur_score": 35.5
+    },
+    {
+      "frame": 176,
+      "time": 7.0,
+      "roll_deg": 1.55,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.01039,
+      "gradient_energy": 0.06706,
+      "blur_score": 29.59
+    },
+    {
+      "frame": 177,
+      "time": 7.04,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.01053,
+      "gradient_energy": 0.06717,
+      "blur_score": 29.65
+    },
+    {
+      "frame": 178,
+      "time": 7.08,
+      "roll_deg": 2.44,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01063,
+      "gradient_energy": 0.06675,
+      "blur_score": 30.68
+    },
+    {
+      "frame": 179,
+      "time": 7.12,
+      "roll_deg": 3.5,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01068,
+      "gradient_energy": 0.06828,
+      "blur_score": 35.7
+    },
+    {
+      "frame": 180,
+      "time": 7.16,
+      "roll_deg": 0.0,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.01084,
+      "gradient_energy": 0.07088,
+      "blur_score": 34.42
+    },
+    {
+      "frame": 181,
+      "time": 7.2,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.01092,
+      "gradient_energy": 0.07092,
+      "blur_score": 34.8
+    },
+    {
+      "frame": 182,
+      "time": 7.24,
+      "roll_deg": 1.25,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01104,
+      "gradient_energy": 0.07131,
+      "blur_score": 33.7
+    },
+    {
+      "frame": 183,
+      "time": 7.28,
+      "roll_deg": 2.12,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.01121,
+      "gradient_energy": 0.07237,
+      "blur_score": 34.62
+    },
+    {
+      "frame": 184,
+      "time": 7.32,
+      "roll_deg": 1.27,
+      "roll_lines": 9,
+      "roll_confidence": "medium",
+      "edge_density": 0.01106,
+      "gradient_energy": 0.07271,
+      "blur_score": 36.17
+    },
+    {
+      "frame": 185,
+      "time": 7.36,
+      "roll_deg": 0.0,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01195,
+      "gradient_energy": 0.07374,
+      "blur_score": 33.98
+    },
+    {
+      "frame": 186,
+      "time": 7.4,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.01153,
+      "gradient_energy": 0.07495,
+      "blur_score": 34.33
+    },
+    {
+      "frame": 187,
+      "time": 7.44,
+      "roll_deg": 1.97,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01077,
+      "gradient_energy": 0.07258,
+      "blur_score": 30.11
+    },
+    {
+      "frame": 188,
+      "time": 7.48,
+      "roll_deg": 1.85,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01041,
+      "gradient_energy": 0.07221,
+      "blur_score": 30.86
+    },
+    {
+      "frame": 189,
+      "time": 7.52,
+      "roll_deg": 1.55,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00995,
+      "gradient_energy": 0.07086,
+      "blur_score": 33.89
+    },
+    {
+      "frame": 190,
+      "time": 7.56,
+      "roll_deg": 1.27,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.01043,
+      "gradient_energy": 0.06943,
+      "blur_score": 36.67
+    },
+    {
+      "frame": 191,
+      "time": 7.6,
+      "roll_deg": -19.98,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00992,
+      "gradient_energy": 0.06522,
+      "blur_score": 60.18
+    },
+    {
+      "frame": 192,
+      "time": 7.64,
+      "roll_deg": -19.44,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.0105,
+      "gradient_energy": 0.06904,
+      "blur_score": 58.9
+    },
+    {
+      "frame": 193,
+      "time": 7.68,
+      "roll_deg": -18.96,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01037,
+      "gradient_energy": 0.07142,
+      "blur_score": 55.52
+    },
+    {
+      "frame": 194,
+      "time": 7.72,
+      "roll_deg": -19.8,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01293,
+      "gradient_energy": 0.07681,
+      "blur_score": 53.94
+    },
+    {
+      "frame": 195,
+      "time": 7.76,
+      "roll_deg": -18.03,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.0135,
+      "gradient_energy": 0.08012,
+      "blur_score": 57.46
+    },
+    {
+      "frame": 196,
+      "time": 7.8,
+      "roll_deg": -19.76,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.0142,
+      "gradient_energy": 0.08078,
+      "blur_score": 69.3
+    },
+    {
+      "frame": 197,
+      "time": 7.84,
+      "roll_deg": -19.89,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01549,
+      "gradient_energy": 0.08258,
+      "blur_score": 81.97
+    },
+    {
+      "frame": 198,
+      "time": 7.88,
+      "roll_deg": -20.85,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01477,
+      "gradient_energy": 0.08357,
+      "blur_score": 79.99
+    },
+    {
+      "frame": 199,
+      "time": 7.92,
+      "roll_deg": -21.0,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01604,
+      "gradient_energy": 0.08529,
+      "blur_score": 74.13
+    },
+    {
+      "frame": 200,
+      "time": 7.96,
+      "roll_deg": -20.81,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01658,
+      "gradient_energy": 0.08733,
+      "blur_score": 81.11
+    },
+    {
+      "frame": 201,
+      "time": 8.0,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.01583,
+      "gradient_energy": 0.08747,
+      "blur_score": 79.49
+    },
+    {
+      "frame": 202,
+      "time": 8.04,
+      "roll_deg": -19.44,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01564,
+      "gradient_energy": 0.08747,
+      "blur_score": 79.43
+    },
+    {
+      "frame": 203,
+      "time": 8.08,
+      "roll_deg": -21.8,
+      "roll_lines": 6,
+      "roll_confidence": "medium",
+      "edge_density": 0.01552,
+      "gradient_energy": 0.08674,
+      "blur_score": 75.74
+    },
+    {
+      "frame": 204,
+      "time": 8.12,
+      "roll_deg": -20.7,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01514,
+      "gradient_energy": 0.08295,
+      "blur_score": 65.96
+    },
+    {
+      "frame": 205,
+      "time": 8.16,
+      "roll_deg": -21.91,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01448,
+      "gradient_energy": 0.08179,
+      "blur_score": 70.52
+    },
+    {
+      "frame": 206,
+      "time": 8.2,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.01456,
+      "gradient_energy": 0.0818,
+      "blur_score": 71.58
+    },
+    {
+      "frame": 207,
+      "time": 8.24,
+      "roll_deg": -23.7,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.01411,
+      "gradient_energy": 0.08111,
+      "blur_score": 70.68
+    },
+    {
+      "frame": 208,
+      "time": 8.28,
+      "roll_deg": -18.43,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.0137,
+      "gradient_energy": 0.07987,
+      "blur_score": 64.26
+    },
+    {
+      "frame": 209,
+      "time": 8.32,
+      "roll_deg": -18.89,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01394,
+      "gradient_energy": 0.07696,
+      "blur_score": 56.12
+    },
+    {
+      "frame": 210,
+      "time": 8.36,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.01362,
+      "gradient_energy": 0.07384,
+      "blur_score": 59.79
+    },
+    {
+      "frame": 211,
+      "time": 8.4,
+      "roll_deg": -24.54,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01314,
+      "gradient_energy": 0.07215,
+      "blur_score": 73.14
+    },
+    {
+      "frame": 212,
+      "time": 8.44,
+      "roll_deg": -18.43,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.01358,
+      "gradient_energy": 0.0704,
+      "blur_score": 76.57
+    },
+    {
+      "frame": 213,
+      "time": 8.48,
+      "roll_deg": -24.44,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01205,
+      "gradient_energy": 0.06597,
+      "blur_score": 69.56
+    },
+    {
+      "frame": 214,
+      "time": 8.52,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.01118,
+      "gradient_energy": 0.06297,
+      "blur_score": 67.86
+    },
+    {
+      "frame": 215,
+      "time": 8.56,
+      "roll_deg": -14.74,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.01032,
+      "gradient_energy": 0.06024,
+      "blur_score": 71.52
+    },
+    {
+      "frame": 216,
+      "time": 8.6,
+      "roll_deg": -7.43,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.01031,
+      "gradient_energy": 0.05849,
+      "blur_score": 73.07
+    },
+    {
+      "frame": 217,
+      "time": 8.64,
+      "roll_deg": -9.09,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.0096,
+      "gradient_energy": 0.05509,
+      "blur_score": 58.42
+    },
+    {
+      "frame": 218,
+      "time": 8.68,
+      "roll_deg": -9.82,
+      "roll_lines": 7,
+      "roll_confidence": "medium",
+      "edge_density": 0.00794,
+      "gradient_energy": 0.05109,
+      "blur_score": 44.0
+    },
+    {
+      "frame": 219,
+      "time": 8.72,
+      "roll_deg": -3.87,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00725,
+      "gradient_energy": 0.04663,
+      "blur_score": 33.99
+    },
+    {
+      "frame": 220,
+      "time": 8.76,
+      "roll_deg": -23.05,
+      "roll_lines": 8,
+      "roll_confidence": "medium",
+      "edge_density": 0.00594,
+      "gradient_energy": 0.0428,
+      "blur_score": 28.16
+    },
+    {
+      "frame": 221,
+      "time": 8.8,
+      "roll_deg": -20.38,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00563,
+      "gradient_energy": 0.04067,
+      "blur_score": 28.22
+    },
+    {
+      "frame": 222,
+      "time": 8.84,
+      "roll_deg": 8.37,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00519,
+      "gradient_energy": 0.03986,
+      "blur_score": 30.12
+    },
+    {
+      "frame": 223,
+      "time": 8.88,
+      "roll_deg": null,
+      "roll_lines": 1,
+      "roll_confidence": "low",
+      "edge_density": 0.00492,
+      "gradient_energy": 0.03862,
+      "blur_score": 30.43
+    },
+    {
+      "frame": 224,
+      "time": 8.92,
+      "roll_deg": -23.63,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00467,
+      "gradient_energy": 0.03832,
+      "blur_score": 32.36
+    },
+    {
+      "frame": 225,
+      "time": 8.96,
+      "roll_deg": 3.47,
+      "roll_lines": 4,
+      "roll_confidence": "low",
+      "edge_density": 0.00472,
+      "gradient_energy": 0.03776,
+      "blur_score": 34.39
+    },
+    {
+      "frame": 226,
+      "time": 9.0,
+      "roll_deg": null,
+      "roll_lines": 2,
+      "roll_confidence": "low",
+      "edge_density": 0.0049,
+      "gradient_energy": 0.03731,
+      "blur_score": 34.03
+    },
+    {
+      "frame": 227,
+      "time": 9.04,
+      "roll_deg": -10.62,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00489,
+      "gradient_energy": 0.03736,
+      "blur_score": 34.04
+    },
+    {
+      "frame": 228,
+      "time": 9.08,
+      "roll_deg": 0.0,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00481,
+      "gradient_energy": 0.03739,
+      "blur_score": 37.58
+    },
+    {
+      "frame": 229,
+      "time": 9.12,
+      "roll_deg": 22.38,
+      "roll_lines": 3,
+      "roll_confidence": "low",
+      "edge_density": 0.00452,
+      "gradient_energy": 0.03758,
+      "blur_score": 38.82
+    },
+    {
+      "frame": 230,
+      "time": 9.16,
+      "roll_deg": 7.13,
+      "roll_lines": 5,
+      "roll_confidence": "medium",
+      "edge_density": 0.00471,
+      "gradient_energy": 0.03786,
+      "blur_score": 39.82
+    }
+  ]
+}
