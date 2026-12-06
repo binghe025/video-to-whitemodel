@@ -21,6 +21,14 @@
 **/pose_ordered.json
 **/pose_render_v4_metrics.json
 
+# 本地依赖与深度模型权重
+vendor/
+*.pth
+*.onnx
+
+# 可由模型重算的原始深度浮点数组
+**/depths_raw/
+
 # Python 缓存
 __pycache__/
 *.py[cod]

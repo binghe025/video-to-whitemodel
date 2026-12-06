@@ -48,8 +48,8 @@ def main():
     ap.add_argument("--render", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--mode", required=True, choices=["white", "stylized"])
-    ap.add_argument("--route", default="A", choices=["A", "B"],
-                    help="路线标记：A=质感转绘，B=结构重标定转绘；判据相同")
+    ap.add_argument("--route", default="A", choices=["A", "B", "D3"],
+                    help="路线标记：A=质感转绘，B=结构重标定转绘，D3=逐帧深度3D白膜；判据相同")
     ap.add_argument("--step", type=int, default=5)
     args = ap.parse_args()
 

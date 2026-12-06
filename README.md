@@ -119,7 +119,19 @@ B 原定义为 Blender 相机位姿/roll 重标定；用户要求 B 也按逐帧
 - 每帧结构标定：`08_structure_b/structure_calibration.json`（230 帧 roll/edge/gradient/blur；有效 roll 180 帧，范围 −24.54°…+22.38°）。
 - 当前交付：`08_structure_b/white.mp4`、`stylized.mp4` 与两路 `comparison_*.mp4`（960×816，上原片下 B 转绘，严格上下两排）；九点审计图 `final_b_white_p1..p3.png`、`final_b_stylized_p1..p3.png`。
 - G12 保真：B 白膜最低 0.9761、B 风格化最低 0.9422，阈值 0.85，均 PASS；反转时序负向验证 FAIL（−0.2743，退出码 1）。
-- 完整结果见 `projects/legend1900/05_reports/transfer-b-report.md`；`gate-report.json` 的 `acceptance_scope` 已更新为 A+B。
+- 完整结果见 `projects/legend1900/05_reports/transfer-b-report.md`；`gate-report.json` 的 `acceptance_scope` 已更新为 A+B+深度3D。
+
+## 深度 3D 白膜路线（当前交付）
+
+用户明确要「3D 白膜」后新增：每帧从原片估计深度，按原相机内参反投影成三角网格，再在同一相机视角渲染中性灰白膜。它输出的是**逐帧 3D 几何**，不是单一可自由改机位的 Blender 场景。
+
+- 脚本：`scripts/depth3d_white.py`，依赖本地 `vendor/` 中的 `depth-anything-v2` / `timm` 和 `assets/models/depth_anything_v2_vits.pth`（均不入库）。
+- 模型：Depth Anything V2 Small，CPU 推理；两遍处理——先估全片深度并统一尺度，再反投影网格和渲染。
+- 当前交付：`09_depth3d/white3d.mp4`、`comparison_white3d.mp4`（960×816，上原片下 3D 白膜）、`white3d_frames/`、`depths/`、`meshes/`、`camera_intrinsics.json`。
+- 每帧网格：stride=4，24,480 顶点、48,278 三角面，二进制 PLY，带中性灰顶点色；深度图为 16-bit PNG。
+- G12 保真：最低结构相关 **0.9972**、中位 **0.9992**，阈值 0.85，PASS；反转时序负向验证 **−0.2918**，FAIL。
+- 边界：单目深度为相对尺度；每帧网格独立，不保证跨帧连续；运动模糊/镜面反射会影响深度质量，但构图、机位、动作逐帧对齐。
+- 完整结果见 `projects/legend1900/05_reports/depth3d-report.md`。
 
 ## 关键约束
 

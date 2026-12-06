@@ -1,0 +1,301 @@
+{
+  "gate": "G12",
+  "name": "转绘保真（逐帧构图/结构对齐）",
+  "route": "D3",
+  "mode": "white",
+  "reference_frames": 230,
+  "render_frames": 230,
+  "frame_count_match": true,
+  "sampled": 46,
+  "primary_metric": "structure_corr（σ=10 低频结构相关，不可由调色/去纹理伪造）",
+  "thresholds": {
+    "structure_corr": 0.85
+  },
+  "min_structure_corr": 0.9972,
+  "median_structure_corr": 0.9992,
+  "reference_only_metrics": {
+    "note": "以下仅记录，不作为判据：白膜去纹理、风格化调色会天然拉低这些值",
+    "median_ssim": 0.8919,
+    "median_edge_corr": 0.7285
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "structure_corr": 0.9997,
+      "ssim": 0.8723,
+      "edge_corr": 0.7882
+    },
+    {
+      "frame": 6,
+      "structure_corr": 0.9996,
+      "ssim": 0.8739,
+      "edge_corr": 0.7359
+    },
+    {
+      "frame": 11,
+      "structure_corr": 0.9994,
+      "ssim": 0.8781,
+      "edge_corr": 0.6796
+    },
+    {
+      "frame": 16,
+      "structure_corr": 0.9997,
+      "ssim": 0.8933,
+      "edge_corr": 0.6753
+    },
+    {
+      "frame": 21,
+      "structure_corr": 0.9996,
+      "ssim": 0.8964,
+      "edge_corr": 0.6814
+    },
+    {
+      "frame": 26,
+      "structure_corr": 0.9996,
+      "ssim": 0.8951,
+      "edge_corr": 0.6115
+    },
+    {
+      "frame": 31,
+      "structure_corr": 0.9996,
+      "ssim": 0.8911,
+      "edge_corr": 0.5628
+    },
+    {
+      "frame": 36,
+      "structure_corr": 0.9996,
+      "ssim": 0.8973,
+      "edge_corr": 0.6107
+    },
+    {
+      "frame": 41,
+      "structure_corr": 0.9993,
+      "ssim": 0.8832,
+      "edge_corr": 0.5705
+    },
+    {
+      "frame": 46,
+      "structure_corr": 0.9994,
+      "ssim": 0.8977,
+      "edge_corr": 0.5705
+    },
+    {
+      "frame": 51,
+      "structure_corr": 0.9995,
+      "ssim": 0.8901,
+      "edge_corr": 0.5904
+    },
+    {
+      "frame": 56,
+      "structure_corr": 0.9991,
+      "ssim": 0.8744,
+      "edge_corr": 0.6207
+    },
+    {
+      "frame": 61,
+      "structure_corr": 0.9993,
+      "ssim": 0.8578,
+      "edge_corr": 0.6293
+    },
+    {
+      "frame": 66,
+      "structure_corr": 0.999,
+      "ssim": 0.8204,
+      "edge_corr": 0.7057
+    },
+    {
+      "frame": 71,
+      "structure_corr": 0.9992,
+      "ssim": 0.8238,
+      "edge_corr": 0.7232
+    },
+    {
+      "frame": 76,
+      "structure_corr": 0.9978,
+      "ssim": 0.8505,
+      "edge_corr": 0.7084
+    },
+    {
+      "frame": 81,
+      "structure_corr": 0.9982,
+      "ssim": 0.8453,
+      "edge_corr": 0.7157
+    },
+    {
+      "frame": 86,
+      "structure_corr": 0.9975,
+      "ssim": 0.8547,
+      "edge_corr": 0.7499
+    },
+    {
+      "frame": 91,
+      "structure_corr": 0.9972,
+      "ssim": 0.8657,
+      "edge_corr": 0.7405
+    },
+    {
+      "frame": 96,
+      "structure_corr": 0.9974,
+      "ssim": 0.8781,
+      "edge_corr": 0.7611
+    },
+    {
+      "frame": 101,
+      "structure_corr": 0.9973,
+      "ssim": 0.8888,
+      "edge_corr": 0.7687
+    },
+    {
+      "frame": 106,
+      "structure_corr": 0.999,
+      "ssim": 0.8863,
+      "edge_corr": 0.7674
+    },
+    {
+      "frame": 111,
+      "structure_corr": 0.9994,
+      "ssim": 0.8763,
+      "edge_corr": 0.7995
+    },
+    {
+      "frame": 116,
+      "structure_corr": 0.9979,
+      "ssim": 0.9114,
+      "edge_corr": 0.6759
+    },
+    {
+      "frame": 121,
+      "structure_corr": 0.9985,
+      "ssim": 0.8999,
+      "edge_corr": 0.6776
+    },
+    {
+      "frame": 126,
+      "structure_corr": 0.998,
+      "ssim": 0.933,
+      "edge_corr": 0.7347
+    },
+    {
+      "frame": 131,
+      "structure_corr": 0.9981,
+      "ssim": 0.9205,
+      "edge_corr": 0.7122
+    },
+    {
+      "frame": 136,
+      "structure_corr": 0.9981,
+      "ssim": 0.934,
+      "edge_corr": 0.7507
+    },
+    {
+      "frame": 141,
+      "structure_corr": 0.9979,
+      "ssim": 0.9383,
+      "edge_corr": 0.7513
+    },
+    {
+      "frame": 146,
+      "structure_corr": 0.9977,
+      "ssim": 0.9418,
+      "edge_corr": 0.7338
+    },
+    {
+      "frame": 151,
+      "structure_corr": 0.9991,
+      "ssim": 0.8743,
+      "edge_corr": 0.7817
+    },
+    {
+      "frame": 156,
+      "structure_corr": 0.9977,
+      "ssim": 0.9466,
+      "edge_corr": 0.7425
+    },
+    {
+      "frame": 161,
+      "structure_corr": 0.9976,
+      "ssim": 0.9271,
+      "edge_corr": 0.7119
+    },
+    {
+      "frame": 166,
+      "structure_corr": 0.9975,
+      "ssim": 0.9131,
+      "edge_corr": 0.693
+    },
+    {
+      "frame": 171,
+      "structure_corr": 0.9994,
+      "ssim": 0.8691,
+      "edge_corr": 0.7423
+    },
+    {
+      "frame": 176,
+      "structure_corr": 0.9992,
+      "ssim": 0.8754,
+      "edge_corr": 0.7462
+    },
+    {
+      "frame": 181,
+      "structure_corr": 0.9991,
+      "ssim": 0.8783,
+      "edge_corr": 0.7426
+    },
+    {
+      "frame": 186,
+      "structure_corr": 0.9995,
+      "ssim": 0.8959,
+      "edge_corr": 0.757
+    },
+    {
+      "frame": 191,
+      "structure_corr": 0.9996,
+      "ssim": 0.9143,
+      "edge_corr": 0.7746
+    },
+    {
+      "frame": 196,
+      "structure_corr": 0.9997,
+      "ssim": 0.9204,
+      "edge_corr": 0.6929
+    },
+    {
+      "frame": 201,
+      "structure_corr": 0.9996,
+      "ssim": 0.9235,
+      "edge_corr": 0.7408
+    },
+    {
+      "frame": 206,
+      "structure_corr": 0.9996,
+      "ssim": 0.9174,
+      "edge_corr": 0.7113
+    },
+    {
+      "frame": 211,
+      "structure_corr": 0.9996,
+      "ssim": 0.9066,
+      "edge_corr": 0.7091
+    },
+    {
+      "frame": 216,
+      "structure_corr": 0.9996,
+      "ssim": 0.8986,
+      "edge_corr": 0.7414
+    },
+    {
+      "frame": 221,
+      "structure_corr": 0.9995,
+      "ssim": 0.8927,
+      "edge_corr": 0.7827
+    },
+    {
+      "frame": 226,
+      "structure_corr": 0.9994,
+      "ssim": 0.8834,
+      "edge_corr": 0.775
+    }
+  ],
+  "pass": true,
+  "note": "逐帧按帧号一一配对；低频结构相关达标即证明构图/机位/动作未改，质感变化不影响该指标。"
+}

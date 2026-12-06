@@ -394,9 +394,9 @@ def gate_checks(project):
             comp_detail = "composition.json 无法解析"
     gates.append(("G11", "构图语义达标", comp_ok, comp_detail))
 
-    # G12：转绘保真（A/B 两条逐帧逐像素路线共用）。G10/G11 是针对已作废的
-    # v5 几何重建路线；A/B 均从原片逐帧生成，验收核心是低频结构相关，
-    # 证明转绘未改构图/机位/动作。
+    # G12：逐帧保真（A 质感转绘、B 结构重标定、深度3D 白膜共用）。G10/G11 是针对已作废的
+    # v5 几何重建路线；三条路线均从原片逐帧生成，验收核心是低频结构相关，
+    # 证明没有改变构图/机位/动作。
     g12_ok = False
     g12_detail = "缺少转绘保真报告，未做 G12 校验"
     g12_files = sorted((project / "05_reports").glob("transfer_fidelity_*.json"))
@@ -538,9 +538,9 @@ def cmd_check(args):
         "project": project.name,
         "passed": passed,
         "acceptance_scope": {
-            "active_route": "A-原片逐帧转绘 + B-逐帧逐像素结构重标定",
+            "active_route": "A-原片逐帧转绘 + B-逐帧逐像素结构重标定 + 深度3D-逐帧反投影白膜",
             "binding_gate": "G12",
-            "note": "G10/G11 属已作废的几何重建路线（v1–v5），其 PASS 仅代表文件与参数齐全、内容统计进容差，不代表画面还原。A/B 两条路线均从原片逐帧逐像素生成，还原验收以 G12 逐帧结构保真为准。见 DEPRECATED-v5.md、transfer-report.md 与 transfer-b-report.md。"
+            "note": "G10/G11 属已作废的几何重建路线（v1–v5），其 PASS 仅代表文件与参数齐全、内容统计进容差，不代表画面还原。A/B 与深度3D 均从原片逐帧生成，还原验收以 G12 逐帧结构保真为准。见 DEPRECATED-v5.md、transfer-report.md、transfer-b-report.md 与 depth3d-report.md。"
         },
         "gates": rows,
     }

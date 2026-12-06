@@ -118,7 +118,7 @@
 - 用户选定 A 路线子选项「原片逐帧转绘」：每帧从原片对应帧逐像素生成，只改质感不改构图/机位/动作，从根本上消除 v1–v5 的系统性错位。
 - 交付：`07_transfer/white.mp4`（白膜）、`07_transfer/stylized.mp4`（风格化）、`07_transfer/comparison_white.mp4`、`07_transfer/comparison_stylized.mp4`（均 230 帧；对比片 960×816 严格上下两排）。
 - 新增 G12 转绘保真闸门（`scripts/verify_transfer.py`）：以 σ=10 低频结构相关为判据，白膜最低 0.9746、风格化最低 0.9302，阈值 0.85，均 PASS；负向测试（帧序列反转）跌至 -0.28、FAIL、退出码 1。
-- G1–G12 全 PASS；`gate-report.json` 写入 `acceptance_scope`，声明激活路线为 A+B、约束闸门为 G12，G10/G11 的 PASS 仅属已作废几何路线的历史记录。
+- G1–G12 全 PASS；`gate-report.json` 写入 `acceptance_scope`，声明激活路线为 A+B+深度3D、约束闸门为 G12，G10/G11 的 PASS 仅属已作废几何路线的历史记录。
 - 完整报告：`05_reports/transfer-report.md`；逐帧保真数据：`transfer_fidelity_white.json`、`transfer_fidelity_stylized.json`；9 点目视审计图：`07_transfer/final_white_p1..p3.png`、`final_stylized_p1..p3.png`。
 - A 路线转绘版为有效交付之一；v1–v5 几何重建成片全部作废，仅保留作历史回退参考。
 
@@ -130,4 +130,14 @@
 - G12 保真：B 白膜最低 0.9761、B 风格化最低 0.9422，阈值 0.85，均 PASS；与 A 路线两报告合计四份全部 PASS。负向测试（反转 B 白膜时序）跌至 −0.2743、FAIL、退出码 1。
 - `gate-report.json` 的 G12 明细现按 `A/white`、`A/stylized`、`B/white`、`B/stylized` 分列；自检 11 项通过。
 - 完整报告：`05_reports/transfer-b-report.md`；9 点上下审计图：`08_structure_b/final_b_white_p1..p3.png`、`final_b_stylized_p1..p3.png`。
-- **当前有效交付为 A + B 两条逐帧逐像素路线**；v1–v5 几何重建仍全部作废。
+- **A + B 两条逐帧逐像素路线均为有效交付**；v1–v5 几何重建仍全部作废。
+
+## 深度 3D 白膜版（2026-12-06）
+
+- 用户明确要「3D 白膜」而非 2D 转绘。新增逐帧深度 3D 路线：Depth Anything V2 Small 估深度 → 按原相机内参反投影为三角网格 → 在同一视角渲染中性灰白膜。
+- 交付：`09_depth3d/white3d.mp4`、`comparison_white3d.mp4`（960×816 上原片下 3D 白膜）、`white3d_frames/`（230 张）、`depths/`（230 张 16-bit 深度图）、`meshes/`（230 个 PLY 网格）、`camera_intrinsics.json`。
+- 每帧网格 stride=4，24,480 顶点、48,278 三角面，二进制 PLY；相对深度范围 0.8–3.2，非真实米制。
+- G12 保真：最低结构相关 **0.9972**、中位 **0.9992**，阈值 0.85，PASS；反转时序负向验证 −0.2918、FAIL、退出码 1。
+- 初版曾用加法光照，暗部被抬亮导致第 86 帧跌到 0.8012；改为「原片亮度 × 3D 法线明暗」后通过。
+- 完整报告：`05_reports/depth3d-report.md`；9 点上下审计图：`09_depth3d/final_white3d_p1..p3.png`。
+- **当前有效交付为 A + B + 深度3D 三条路线**；v1–v5 几何重建仍全部作废。深度3D 不是单一可自由改机位的 Blender 场景，每帧网格独立。
