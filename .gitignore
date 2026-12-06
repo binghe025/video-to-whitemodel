@@ -1,9 +1,8 @@
-# 大体积媒体与渲染产物不入库
+# 大体积媒体与渲染产物不入库（PNG/BLEND 按用户要求入库）
 *.mp4
 *.mov
 *.avi
 *.mkv
-*.png
 *.jpg
 *.jpeg
 *.bmp
@@ -11,17 +10,11 @@
 *.tif
 *.tiff
 *.gif
-*.blend
 *.blend1
 *.task
 *.pt
 
-# 逐帧序列与临时试转目录
-**/*_frames/
-**/keyframes/
-**/ref_for_transfer/
-**/transfer_test_*/
-**/08_structure_b_test/
+# 所有 PNG / BLEND 均入库（含试转与逐帧目录）
 
 # 体积较大的姿态中间数据
 **/pose_metrics*.json
