@@ -133,6 +133,16 @@ B 原定义为 Blender 相机位姿/roll 重标定；用户要求 B 也按逐帧
 - 边界：单目深度为相对尺度；每帧网格独立，不保证跨帧连续；运动模糊/镜面反射会影响深度质量，但构图、机位、动作逐帧对齐。
 - 完整结果见 `projects/legend1900/05_reports/depth3d-report.md`。
 
+## Blender 工程封装（当前交付）
+
+把逐帧深度 3D 白膜打包成打开即用的 `.blend`，无需手动导入 PLY。
+
+- 工程：`projects/legend1900/10_blender_whitemodel/whitemodel_depth3d.blend`（约 207MB，压缩）。
+- 230 个网格放在 `Depth3D_White_Frames` 集合，按帧可见性关键帧切换；时间轴 1–230 可直接播放。
+- 相机 `Camera_Original` 与原片内参对齐；默认材质槽 0 `WhiteClay_Baked_1to1` 保证 1:1 渲染，槽 1 `WhiteClay_Lit_ForFreeCamera` 供自由改机位/重布光。
+- 验证帧 1/86/190 的 Blender 渲染与原片低频结构相关为 0.9884 / 0.9870 / 0.9869。
+- 构建脚本：`scripts/build_blender_whitemodel.py`；完整说明见 `projects/legend1900/05_reports/blender-whitemodel-report.md`。
+
 ## 关键约束
 
 - 参考视频帧数必须等于时间轴结束帧；超时长或未指定参数在 `config.json` 中写明默认值。
